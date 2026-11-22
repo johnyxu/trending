@@ -7,14 +7,15 @@
 - **Repository:** [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
 - **Primary Language:** `Rust`
 - **First Seen on Trending:** 2026-11-06
-- **Last Seen on Trending:** 2026-11-21
-- **Total Appearances:** 26 (Daily: 6, Weekly: 12, Monthly: 8)
-- **Latest Stars:** 53,095 | **Latest Forks:** 3,712
+- **Last Seen on Trending:** 2026-11-22
+- **Total Appearances:** 27 (Daily: 6, Weekly: 12, Monthly: 9)
+- **Latest Stars:** 53,243 | **Latest Forks:** 3,727
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-22 | month | #17 | 8,977 stars this month | 53,243 | 3,727 |
 | 2026-11-21 | month | #17 | 8,855 stars this month | 53,095 | 3,712 |
 | 2026-11-20 | month | #17 | 8,717 stars this month | 52,905 | 3,701 |
 | 2026-11-19 | month | #15 | 8,540 stars this month | 52,676 | 3,687 |
