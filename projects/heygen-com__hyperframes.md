@@ -1,20 +1,21 @@
 # [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 
-> AI video you can actually edit. HyperFrames is a free, open-source AI video editor. Describe any video and get a real project you can change down to the frame.
+> Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
 
 ## 📊 Project Metadata
 
 - **Repository:** [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-09-08
-- **Last Seen on Trending:** 2026-11-22
-- **Total Appearances:** 97 (Daily: 5, Weekly: 38, Monthly: 54)
-- **Latest Stars:** 87,874 | **Latest Forks:** 8,179
+- **Last Seen on Trending:** 2026-11-23
+- **Total Appearances:** 98 (Daily: 5, Weekly: 38, Monthly: 55)
+- **Latest Stars:** 88,327 | **Latest Forks:** 8,218
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-23 | month | #14 | 18,847 stars this month | 88,327 | 8,218 |
 | 2026-11-22 | month | #14 | 19,243 stars this month | 87,874 | 8,179 |
 | 2026-11-21 | month | #14 | 19,612 stars this month | 87,497 | 8,128 |
 | 2026-11-20 | month | #14 | 20,032 stars this month | 87,079 | 8,100 |

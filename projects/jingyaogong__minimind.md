@@ -7,14 +7,15 @@
 - **Repository:** [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-09-01
-- **Last Seen on Trending:** 2026-11-22
-- **Total Appearances:** 25 (Daily: 6, Weekly: 6, Monthly: 13)
-- **Latest Stars:** 68,174 | **Latest Forks:** 8,913
+- **Last Seen on Trending:** 2026-11-23
+- **Total Appearances:** 26 (Daily: 7, Weekly: 6, Monthly: 13)
+- **Latest Stars:** 68,755 | **Latest Forks:** 8,987
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-23 | today | #4 | 473 stars today | 68,755 | 8,987 |
 | 2026-11-22 | today | #4 | 488 stars today | 68,174 | 8,913 |
 | 2026-11-21 | today | #4 | 847 stars today | 67,733 | 8,857 |
 | 2026-11-20 | today | #4 | 238 stars today | 66,993 | 8,799 |
