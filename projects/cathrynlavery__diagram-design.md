@@ -1,20 +1,21 @@
 # [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
 
-> Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+> Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 
 ## 📊 Project Metadata
 
 - **Repository:** [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
 - **Primary Language:** `HTML`
 - **First Seen on Trending:** 2026-08-13
-- **Last Seen on Trending:** 2026-11-23
-- **Total Appearances:** 60 (Daily: 22, Weekly: 21, Monthly: 17)
-- **Latest Stars:** 70,358 | **Latest Forks:** 4,716
+- **Last Seen on Trending:** 2026-11-24
+- **Total Appearances:** 61 (Daily: 23, Weekly: 21, Monthly: 17)
+- **Latest Stars:** 71,155 | **Latest Forks:** 4,757
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-24 | today | #9 | 620 stars today | 71,155 | 4,757 |
 | 2026-11-23 | today | #9 | 518 stars today | 70,358 | 4,716 |
 | 2026-11-22 | today | #9 | 583 stars today | 69,822 | 4,686 |
 | 2026-11-21 | today | #9 | 636 stars today | 69,330 | 4,651 |

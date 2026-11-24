@@ -7,14 +7,15 @@
 - **Repository:** [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-08-16
-- **Last Seen on Trending:** 2026-11-23
-- **Total Appearances:** 29 (Daily: 13, Weekly: 11, Monthly: 5)
-- **Latest Stars:** 62,841 | **Latest Forks:** 5,702
+- **Last Seen on Trending:** 2026-11-24
+- **Total Appearances:** 30 (Daily: 14, Weekly: 11, Monthly: 5)
+- **Latest Stars:** 63,928 | **Latest Forks:** 5,812
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-24 | today | #3 | 790 stars today | 63,928 | 5,812 |
 | 2026-11-23 | today | #3 | 699 stars today | 62,841 | 5,702 |
 | 2026-11-22 | today | #3 | 769 stars today | 62,102 | 5,633 |
 | 2026-11-21 | today | #3 | 773 stars today | 61,454 | 5,570 |

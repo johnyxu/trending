@@ -7,14 +7,15 @@
 - **Repository:** [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-11-08
-- **Last Seen on Trending:** 2026-11-23
-- **Total Appearances:** 17 (Daily: 4, Weekly: 4, Monthly: 9)
-- **Latest Stars:** 115,904 | **Latest Forks:** 13,252
+- **Last Seen on Trending:** 2026-11-24
+- **Total Appearances:** 18 (Daily: 4, Weekly: 4, Monthly: 10)
+- **Latest Stars:** 116,434 | **Latest Forks:** 13,293
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-24 | month | #12 | 21,780 stars this month | 116,434 | 13,293 |
 | 2026-11-23 | month | #11 | 21,408 stars this month | 115,904 | 13,252 |
 | 2026-11-22 | month | #11 | 21,093 stars this month | 115,504 | 13,223 |
 | 2026-11-21 | month | #11 | 20,748 stars this month | 115,086 | 13,183 |

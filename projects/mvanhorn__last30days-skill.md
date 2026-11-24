@@ -7,14 +7,16 @@
 - **Repository:** [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-11-23
-- **Total Appearances:** 17 (Daily: 12, Weekly: 5, Monthly: 0)
-- **Latest Stars:** 72,798 | **Latest Forks:** 6,430
+- **Last Seen on Trending:** 2026-11-24
+- **Total Appearances:** 19 (Daily: 13, Weekly: 6, Monthly: 0)
+- **Latest Stars:** 73,597 | **Latest Forks:** 6,494
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-24 | week | #5 | 5,448 stars this week | 73,597 | 6,494 |
+| 2026-11-24 | today | #10 | 797 stars today | 73,597 | 6,494 |
 | 2026-11-23 | week | #5 | 4,731 stars this week | 72,798 | 6,430 |
 | 2026-11-23 | today | #10 | 668 stars today | 72,798 | 6,430 |
 | 2026-11-22 | week | #5 | 4,198 stars this week | 72,031 | 6,375 |

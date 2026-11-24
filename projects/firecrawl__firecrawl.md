@@ -7,14 +7,15 @@
 - **Repository:** [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-08-11
-- **Last Seen on Trending:** 2026-11-23
-- **Total Appearances:** 5 (Daily: 5, Weekly: 0, Monthly: 0)
-- **Latest Stars:** 207,098 | **Latest Forks:** 10,822
+- **Last Seen on Trending:** 2026-11-24
+- **Total Appearances:** 6 (Daily: 6, Weekly: 0, Monthly: 0)
+- **Latest Stars:** 208,125 | **Latest Forks:** 10,875
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-24 | today | #6 | 924 stars today | 208,125 | 10,875 |
 | 2026-11-23 | today | #6 | 915 stars today | 207,098 | 10,822 |
 | 2026-11-22 | today | #6 | 1,006 stars today | 206,249 | 10,783 |
 | 2026-11-21 | today | #6 | 1,241 stars today | 205,369 | 10,742 |
