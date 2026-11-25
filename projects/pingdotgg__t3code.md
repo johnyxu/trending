@@ -7,14 +7,15 @@
 - **Repository:** [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-11-24
-- **Total Appearances:** 102 (Daily: 9, Weekly: 26, Monthly: 67)
-- **Latest Stars:** 75,491 | **Latest Forks:** 12,494
+- **Last Seen on Trending:** 2026-11-25
+- **Total Appearances:** 103 (Daily: 9, Weekly: 26, Monthly: 68)
+- **Latest Stars:** 77,956 | **Latest Forks:** 13,379
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-25 | month | #4 | 47,147 stars this month | 77,956 | 13,379 |
 | 2026-11-24 | month | #4 | 44,453 stars this month | 75,491 | 12,494 |
 | 2026-11-23 | month | #4 | 41,514 stars this month | 71,887 | 12,143 |
 | 2026-11-22 | month | #4 | 40,025 stars this month | 69,623 | 11,905 |

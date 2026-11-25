@@ -1,0 +1,18 @@
+# [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
+
+> 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.
+
+## 📊 Project Metadata
+
+- **Repository:** [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
+- **Primary Language:** `JavaScript`
+- **First Seen on Trending:** 2026-11-25
+- **Last Seen on Trending:** 2026-11-25
+- **Total Appearances:** 1 (Daily: 0, Weekly: 0, Monthly: 1)
+- **Latest Stars:** 86,327 | **Latest Forks:** 2,437
+
+## 📈 Trending History
+
+| Date | Range | Rank | Period Stars | Total Stars | Forks |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-25 | month | #9 | 48,193 stars this month | 86,327 | 2,437 |

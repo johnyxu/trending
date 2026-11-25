@@ -7,14 +7,16 @@
 - **Repository:** [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-11-14
-- **Last Seen on Trending:** 2026-11-24
-- **Total Appearances:** 23 (Daily: 5, Weekly: 10, Monthly: 8)
-- **Latest Stars:** 14,726 | **Latest Forks:** 1,428
+- **Last Seen on Trending:** 2026-11-25
+- **Total Appearances:** 25 (Daily: 5, Weekly: 11, Monthly: 9)
+- **Latest Stars:** 14,931 | **Latest Forks:** 1,438
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-25 | month | #8 | 5,292 stars this month | 14,931 | 1,438 |
+| 2026-11-25 | week | #1 | 1,956 stars this week | 14,931 | 1,438 |
 | 2026-11-24 | month | #8 | 5,093 stars this month | 14,726 | 1,428 |
 | 2026-11-24 | week | #1 | 2,395 stars this week | 14,726 | 1,428 |
 | 2026-11-23 | month | #8 | 4,793 stars this month | 14,459 | 1,430 |

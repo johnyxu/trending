@@ -7,14 +7,15 @@
 - **Repository:** [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-10-26
-- **Last Seen on Trending:** 2026-11-24
-- **Total Appearances:** 27 (Daily: 1, Weekly: 10, Monthly: 16)
-- **Latest Stars:** 31,976 | **Latest Forks:** 3,921
+- **Last Seen on Trending:** 2026-11-25
+- **Total Appearances:** 28 (Daily: 1, Weekly: 10, Monthly: 17)
+- **Latest Stars:** 32,227 | **Latest Forks:** 3,941
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-25 | month | #14 | 12,213 stars this month | 32,227 | 3,941 |
 | 2026-11-24 | month | #13 | 12,148 stars this month | 31,976 | 3,921 |
 | 2026-11-23 | month | #12 | 12,006 stars this month | 31,668 | 3,900 |
 | 2026-11-22 | month | #12 | 11,925 stars this month | 31,414 | 3,881 |
