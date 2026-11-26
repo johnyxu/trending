@@ -7,14 +7,15 @@
 - **Repository:** [meta/astryx](https://github.com/meta/astryx)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-11-08
-- **Last Seen on Trending:** 2026-11-25
-- **Total Appearances:** 17 (Daily: 6, Weekly: 11, Monthly: 0)
-- **Latest Stars:** 32,915 | **Latest Forks:** 2,580
+- **Last Seen on Trending:** 2026-11-26
+- **Total Appearances:** 18 (Daily: 6, Weekly: 12, Monthly: 0)
+- **Latest Stars:** 33,173 | **Latest Forks:** 2,594
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-26 | week | #10 | 2,635 stars this week | 33,173 | 2,594 |
 | 2026-11-25 | week | #9 | 2,890 stars this week | 32,915 | 2,580 |
 | 2026-11-24 | week | #9 | 3,165 stars this week | 32,651 | 2,564 |
 | 2026-11-23 | week | #9 | 3,626 stars this week | 32,268 | 2,532 |

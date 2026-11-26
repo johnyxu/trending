@@ -7,14 +7,15 @@
 - **Repository:** [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-08-28
-- **Last Seen on Trending:** 2026-11-25
-- **Total Appearances:** 69 (Daily: 14, Weekly: 21, Monthly: 34)
-- **Latest Stars:** 119,595 | **Latest Forks:** 10,394
+- **Last Seen on Trending:** 2026-11-26
+- **Total Appearances:** 70 (Daily: 14, Weekly: 21, Monthly: 35)
+- **Latest Stars:** 119,808 | **Latest Forks:** 10,419
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-26 | month | #6 | 17,424 stars this month | 119,808 | 10,419 |
 | 2026-11-25 | month | #6 | 17,462 stars this month | 119,595 | 10,394 |
 | 2026-11-24 | month | #6 | 17,492 stars this month | 119,374 | 10,372 |
 | 2026-11-23 | month | #6 | 17,416 stars this month | 119,106 | 10,351 |

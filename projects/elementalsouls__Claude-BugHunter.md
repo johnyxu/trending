@@ -1,20 +1,22 @@
 # [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
 
-> A Claude Code skill bundle for bug hunting and external red-team work - 84 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+> A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 
 ## 📊 Project Metadata
 
 - **Repository:** [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-11-16
-- **Last Seen on Trending:** 2026-11-25
-- **Total Appearances:** 16 (Daily: 9, Weekly: 1, Monthly: 6)
-- **Latest Stars:** 21,713 | **Latest Forks:** 2,256
+- **Last Seen on Trending:** 2026-11-26
+- **Total Appearances:** 18 (Daily: 10, Weekly: 1, Monthly: 7)
+- **Latest Stars:** 23,213 | **Latest Forks:** 2,377
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-26 | month | #17 | 17,223 stars this month | 23,213 | 2,377 |
+| 2026-11-26 | today | #1 | 1,652 stars today | 23,213 | 2,377 |
 | 2026-11-25 | month | #17 | 15,607 stars this month | 21,713 | 2,256 |
 | 2026-11-25 | today | #1 | 1,826 stars today | 21,713 | 2,256 |
 | 2026-11-24 | month | #16 | 13,817 stars this month | 20,113 | 2,121 |

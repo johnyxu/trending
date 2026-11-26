@@ -7,12 +7,13 @@
 - **Repository:** [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
 - **Primary Language:** `JavaScript`
 - **First Seen on Trending:** 2026-11-25
-- **Last Seen on Trending:** 2026-11-25
-- **Total Appearances:** 1 (Daily: 0, Weekly: 0, Monthly: 1)
-- **Latest Stars:** 86,327 | **Latest Forks:** 2,437
+- **Last Seen on Trending:** 2026-11-26
+- **Total Appearances:** 2 (Daily: 0, Weekly: 0, Monthly: 2)
+- **Latest Stars:** 87,307 | **Latest Forks:** 2,473
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-26 | month | #9 | 47,629 stars this month | 87,307 | 2,473 |
 | 2026-11-25 | month | #9 | 48,193 stars this month | 86,327 | 2,437 |

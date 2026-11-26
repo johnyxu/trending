@@ -7,14 +7,15 @@
 - **Repository:** [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-10-30
-- **Last Seen on Trending:** 2026-11-25
-- **Total Appearances:** 25 (Daily: 7, Weekly: 11, Monthly: 7)
-- **Latest Stars:** 27,594 | **Latest Forks:** 3,945
+- **Last Seen on Trending:** 2026-11-26
+- **Total Appearances:** 26 (Daily: 7, Weekly: 11, Monthly: 8)
+- **Latest Stars:** 27,887 | **Latest Forks:** 3,978
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-26 | month | #3 | 22,391 stars this month | 27,887 | 3,978 |
 | 2026-11-25 | month | #3 | 22,073 stars this month | 27,594 | 3,945 |
 | 2026-11-24 | month | #3 | 21,809 stars this month | 27,263 | 3,881 |
 | 2026-11-23 | month | #3 | 21,485 stars this month | 26,872 | 3,838 |

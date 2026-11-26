@@ -7,14 +7,15 @@
 - **Repository:** [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
 - **Primary Language:** `Rust`
 - **First Seen on Trending:** 2026-07-31
-- **Last Seen on Trending:** 2026-11-25
-- **Total Appearances:** 79 (Daily: 15, Weekly: 18, Monthly: 46)
-- **Latest Stars:** 116,393 | **Latest Forks:** 6,954
+- **Last Seen on Trending:** 2026-11-26
+- **Total Appearances:** 80 (Daily: 15, Weekly: 18, Monthly: 47)
+- **Latest Stars:** 116,989 | **Latest Forks:** 7,000
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-26 | month | #12 | 30,151 stars this month | 116,989 | 7,000 |
 | 2026-11-25 | month | #12 | 30,688 stars this month | 116,393 | 6,954 |
 | 2026-11-24 | month | #11 | 30,675 stars this month | 115,766 | 6,897 |
 | 2026-11-23 | month | #10 | 30,634 stars this month | 115,073 | 6,856 |
