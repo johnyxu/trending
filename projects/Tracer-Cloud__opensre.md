@@ -7,14 +7,15 @@
 - **Repository:** [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-11-20
-- **Last Seen on Trending:** 2026-11-26
-- **Total Appearances:** 7 (Daily: 7, Weekly: 0, Monthly: 0)
-- **Latest Stars:** 15,567 | **Latest Forks:** 2,033
+- **Last Seen on Trending:** 2026-11-27
+- **Total Appearances:** 8 (Daily: 8, Weekly: 0, Monthly: 0)
+- **Latest Stars:** 15,873 | **Latest Forks:** 2,069
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-27 | today | #13 | 327 stars today | 15,873 | 2,069 |
 | 2026-11-26 | today | #13 | 348 stars today | 15,567 | 2,033 |
 | 2026-11-25 | today | #13 | 398 stars today | 15,250 | 2,016 |
 | 2026-11-24 | today | #13 | 436 stars today | 14,906 | 1,996 |

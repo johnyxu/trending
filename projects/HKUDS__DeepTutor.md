@@ -7,14 +7,15 @@
 - **Repository:** [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-07-31
-- **Last Seen on Trending:** 2026-11-26
-- **Total Appearances:** 50 (Daily: 6, Weekly: 2, Monthly: 42)
-- **Latest Stars:** 62,834 | **Latest Forks:** 7,580
+- **Last Seen on Trending:** 2026-11-27
+- **Total Appearances:** 51 (Daily: 6, Weekly: 2, Monthly: 43)
+- **Latest Stars:** 63,435 | **Latest Forks:** 7,652
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-27 | month | #10 | 20,206 stars this month | 63,435 | 7,652 |
 | 2026-11-26 | month | #10 | 20,351 stars this month | 62,834 | 7,580 |
 | 2026-11-25 | month | #10 | 20,099 stars this month | 62,424 | 7,515 |
 | 2026-11-24 | month | #9 | 19,919 stars this month | 62,021 | 7,465 |

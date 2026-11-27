@@ -1,20 +1,21 @@
 # [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
 
-> AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing.
+> AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
 
 ## 📊 Project Metadata
 
 - **Repository:** [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-09-22
-- **Last Seen on Trending:** 2026-11-26
-- **Total Appearances:** 8 (Daily: 8, Weekly: 0, Monthly: 0)
-- **Latest Stars:** 16,312 | **Latest Forks:** 2,340
+- **Last Seen on Trending:** 2026-11-27
+- **Total Appearances:** 9 (Daily: 9, Weekly: 0, Monthly: 0)
+- **Latest Stars:** 17,082 | **Latest Forks:** 2,393
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-27 | today | #16 | 774 stars today | 17,082 | 2,393 |
 | 2026-11-26 | today | #16 | 880 stars today | 16,312 | 2,340 |
 | 2026-11-25 | today | #16 | 980 stars today | 15,556 | 2,285 |
 | 2026-11-24 | today | #16 | 907 stars today | 14,670 | 2,227 |

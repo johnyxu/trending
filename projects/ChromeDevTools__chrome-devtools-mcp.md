@@ -7,14 +7,15 @@
 - **Repository:** [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-11-26
-- **Total Appearances:** 26 (Daily: 7, Weekly: 19, Monthly: 0)
-- **Latest Stars:** 59,383 | **Latest Forks:** 4,889
+- **Last Seen on Trending:** 2026-11-27
+- **Total Appearances:** 27 (Daily: 7, Weekly: 20, Monthly: 0)
+- **Latest Stars:** 59,525 | **Latest Forks:** 4,898
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-27 | week | #7 | 1,175 stars this week | 59,525 | 4,898 |
 | 2026-11-26 | week | #7 | 1,203 stars this week | 59,383 | 4,889 |
 | 2026-11-25 | week | #6 | 1,258 stars this week | 59,243 | 4,881 |
 | 2026-11-24 | week | #6 | 1,581 stars this week | 59,079 | 4,910 |
