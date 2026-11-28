@@ -7,13 +7,14 @@
 - **Repository:** [n8n-io/nod](https://github.com/n8n-io/nod)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-11-26
-- **Last Seen on Trending:** 2026-11-27
-- **Total Appearances:** 2 (Daily: 0, Weekly: 2, Monthly: 0)
-- **Latest Stars:** 4,042 | **Latest Forks:** 618
+- **Last Seen on Trending:** 2026-11-28
+- **Total Appearances:** 3 (Daily: 0, Weekly: 3, Monthly: 0)
+- **Latest Stars:** 4,396 | **Latest Forks:** 664
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-28 | week | #4 | 1,424 stars this week | 4,396 | 664 |
 | 2026-11-27 | week | #4 | 1,165 stars this week | 4,042 | 618 |
 | 2026-11-26 | week | #4 | 1,008 stars this week | 3,614 | 575 |

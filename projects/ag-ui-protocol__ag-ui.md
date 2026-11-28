@@ -7,14 +7,15 @@
 - **Repository:** [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-11-15
-- **Last Seen on Trending:** 2026-11-27
-- **Total Appearances:** 13 (Daily: 4, Weekly: 9, Monthly: 0)
-- **Latest Stars:** 21,858 | **Latest Forks:** 2,191
+- **Last Seen on Trending:** 2026-11-28
+- **Total Appearances:** 14 (Daily: 4, Weekly: 10, Monthly: 0)
+- **Latest Stars:** 21,963 | **Latest Forks:** 2,193
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-28 | week | #9 | 1,185 stars this week | 21,963 | 2,193 |
 | 2026-11-27 | week | #9 | 1,269 stars this week | 21,858 | 2,191 |
 | 2026-11-26 | week | #9 | 1,421 stars this week | 21,749 | 2,187 |
 | 2026-11-25 | week | #8 | 1,753 stars this week | 21,608 | 2,174 |

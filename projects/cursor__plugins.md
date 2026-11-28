@@ -7,14 +7,15 @@
 - **Repository:** [cursor/plugins](https://github.com/cursor/plugins)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-08-15
-- **Last Seen on Trending:** 2026-11-27
-- **Total Appearances:** 111 (Daily: 20, Weekly: 30, Monthly: 61)
-- **Latest Stars:** 19,823 | **Latest Forks:** 2,144
+- **Last Seen on Trending:** 2026-11-28
+- **Total Appearances:** 112 (Daily: 21, Weekly: 30, Monthly: 61)
+- **Latest Stars:** 20,037 | **Latest Forks:** 2,241
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-28 | today | #5 | 243 stars today | 20,037 | 2,241 |
 | 2026-11-27 | today | #5 | 270 stars today | 19,823 | 2,144 |
 | 2026-11-26 | today | #5 | 416 stars today | 19,578 | 2,114 |
 | 2026-11-25 | today | #5 | 360 stars today | 19,296 | 2,082 |

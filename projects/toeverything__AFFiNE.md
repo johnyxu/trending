@@ -7,14 +7,15 @@
 - **Repository:** [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-11-20
-- **Last Seen on Trending:** 2026-11-27
-- **Total Appearances:** 8 (Daily: 8, Weekly: 0, Monthly: 0)
-- **Latest Stars:** 79,044 | **Latest Forks:** 5,756
+- **Last Seen on Trending:** 2026-11-28
+- **Total Appearances:** 9 (Daily: 9, Weekly: 0, Monthly: 0)
+- **Latest Stars:** 79,516 | **Latest Forks:** 5,842
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-28 | today | #14 | 474 stars today | 79,516 | 5,842 |
 | 2026-11-27 | today | #14 | 525 stars today | 79,044 | 5,756 |
 | 2026-11-26 | today | #14 | 574 stars today | 78,568 | 5,725 |
 | 2026-11-25 | today | #14 | 584 stars today | 78,081 | 5,704 |

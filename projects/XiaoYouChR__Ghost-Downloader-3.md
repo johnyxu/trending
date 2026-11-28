@@ -7,14 +7,15 @@
 - **Repository:** [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-11-20
-- **Last Seen on Trending:** 2026-11-27
-- **Total Appearances:** 8 (Daily: 8, Weekly: 0, Monthly: 0)
-- **Latest Stars:** 19,287 | **Latest Forks:** 1,161
+- **Last Seen on Trending:** 2026-11-28
+- **Total Appearances:** 9 (Daily: 9, Weekly: 0, Monthly: 0)
+- **Latest Stars:** 19,955 | **Latest Forks:** 1,268
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-28 | today | #15 | 836 stars today | 19,955 | 1,268 |
 | 2026-11-27 | today | #15 | 889 stars today | 19,287 | 1,161 |
 | 2026-11-26 | today | #15 | 951 stars today | 18,393 | 1,103 |
 | 2026-11-25 | today | #15 | 1,092 stars today | 17,549 | 1,058 |
