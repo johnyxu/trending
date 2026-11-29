@@ -1,20 +1,21 @@
 # [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)
 
-> Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
+> Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
 
 ## 📊 Project Metadata
 
 - **Repository:** [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)
 - **Primary Language:** `Shell`
 - **First Seen on Trending:** 2026-11-20
-- **Last Seen on Trending:** 2026-11-28
-- **Total Appearances:** 9 (Daily: 9, Weekly: 0, Monthly: 0)
-- **Latest Stars:** 7,983 | **Latest Forks:** 601
+- **Last Seen on Trending:** 2026-11-29
+- **Total Appearances:** 10 (Daily: 10, Weekly: 0, Monthly: 0)
+- **Latest Stars:** 8,676 | **Latest Forks:** 696
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-29 | today | #12 | 908 stars today | 8,676 | 696 |
 | 2026-11-28 | today | #12 | 530 stars today | 7,983 | 601 |
 | 2026-11-27 | today | #12 | 562 stars today | 7,101 | 475 |
 | 2026-11-26 | today | #12 | 858 stars today | 6,571 | 426 |

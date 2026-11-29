@@ -7,14 +7,16 @@
 - **Repository:** [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-11-17
-- **Last Seen on Trending:** 2026-11-28
-- **Total Appearances:** 19 (Daily: 1, Weekly: 9, Monthly: 9)
-- **Latest Stars:** 11,955 | **Latest Forks:** 989
+- **Last Seen on Trending:** 2026-11-29
+- **Total Appearances:** 21 (Daily: 1, Weekly: 10, Monthly: 10)
+- **Latest Stars:** 12,328 | **Latest Forks:** 1,021
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-29 | month | #18 | 9,025 stars this month | 12,328 | 1,021 |
+| 2026-11-29 | week | #15 | 3,065 stars this week | 12,328 | 1,021 |
 | 2026-11-28 | month | #18 | 8,708 stars this month | 11,955 | 989 |
 | 2026-11-28 | week | #15 | 3,169 stars this week | 11,955 | 989 |
 | 2026-11-27 | month | #18 | 8,408 stars this month | 11,588 | 969 |

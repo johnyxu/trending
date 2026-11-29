@@ -7,14 +7,15 @@
 - **Repository:** [nginx/nginx](https://github.com/nginx/nginx)
 - **Primary Language:** `C`
 - **First Seen on Trending:** 2026-11-20
-- **Last Seen on Trending:** 2026-11-28
-- **Total Appearances:** 9 (Daily: 9, Weekly: 0, Monthly: 0)
-- **Latest Stars:** 33,682 | **Latest Forks:** 8,486
+- **Last Seen on Trending:** 2026-11-29
+- **Total Appearances:** 10 (Daily: 10, Weekly: 0, Monthly: 0)
+- **Latest Stars:** 33,775 | **Latest Forks:** 8,540
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-29 | today | #7 | 135 stars today | 33,775 | 8,540 |
 | 2026-11-28 | today | #7 | 146 stars today | 33,682 | 8,486 |
 | 2026-11-27 | today | #7 | 150 stars today | 33,544 | 8,423 |
 | 2026-11-26 | today | #7 | 176 stars today | 33,398 | 8,407 |
