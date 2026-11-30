@@ -7,14 +7,15 @@
 - **Repository:** [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
 - **Primary Language:** `Go`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-11-29
-- **Total Appearances:** 74 (Daily: 12, Weekly: 34, Monthly: 28)
-- **Latest Stars:** 57,095 | **Latest Forks:** 4,724
+- **Last Seen on Trending:** 2026-11-30
+- **Total Appearances:** 75 (Daily: 12, Weekly: 35, Monthly: 28)
+- **Latest Stars:** 57,282 | **Latest Forks:** 4,692
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-30 | week | #5 | 1,958 stars this week | 57,282 | 4,692 |
 | 2026-11-29 | week | #5 | 2,117 stars this week | 57,095 | 4,724 |
 | 2026-11-28 | week | #5 | 2,335 stars this week | 56,934 | 4,707 |
 | 2026-11-27 | week | #5 | 2,284 stars this week | 56,679 | 4,691 |

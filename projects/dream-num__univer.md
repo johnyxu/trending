@@ -7,14 +7,15 @@
 - **Repository:** [dream-num/univer](https://github.com/dream-num/univer)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-09-23
-- **Last Seen on Trending:** 2026-11-29
-- **Total Appearances:** 26 (Daily: 12, Weekly: 14, Monthly: 0)
-- **Latest Stars:** 32,088 | **Latest Forks:** 2,870
+- **Last Seen on Trending:** 2026-11-30
+- **Total Appearances:** 27 (Daily: 12, Weekly: 15, Monthly: 0)
+- **Latest Stars:** 32,166 | **Latest Forks:** 2,867
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-30 | week | #14 | 1,068 stars this week | 32,166 | 2,867 |
 | 2026-11-29 | week | #14 | 1,163 stars this week | 32,088 | 2,870 |
 | 2026-11-28 | week | #14 | 1,280 stars this week | 32,069 | 2,881 |
 | 2026-11-27 | week | #14 | 1,825 stars this week | 31,985 | 2,874 |

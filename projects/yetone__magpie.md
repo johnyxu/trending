@@ -7,14 +7,15 @@
 - **Repository:** [yetone/magpie](https://github.com/yetone/magpie)
 - **Primary Language:** `Go`
 - **First Seen on Trending:** 2026-11-24
-- **Last Seen on Trending:** 2026-11-29
-- **Total Appearances:** 6 (Daily: 0, Weekly: 0, Monthly: 6)
-- **Latest Stars:** 42,930 | **Latest Forks:** 3,946
+- **Last Seen on Trending:** 2026-11-30
+- **Total Appearances:** 7 (Daily: 0, Weekly: 0, Monthly: 7)
+- **Latest Stars:** 43,322 | **Latest Forks:** 3,980
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-30 | month | #11 | 18,389 stars this month | 43,322 | 3,980 |
 | 2026-11-29 | month | #11 | 18,815 stars this month | 42,930 | 3,946 |
 | 2026-11-28 | month | #11 | 19,543 stars this month | 42,580 | 3,919 |
 | 2026-11-27 | month | #11 | 20,130 stars this month | 42,130 | 3,872 |
