@@ -7,14 +7,15 @@
 - **Repository:** [we-promise/sure](https://github.com/we-promise/sure)
 - **Primary Language:** `Ruby`
 - **First Seen on Trending:** 2026-11-11
-- **Last Seen on Trending:** 2026-11-30
-- **Total Appearances:** 20 (Daily: 5, Weekly: 15, Monthly: 0)
-- **Latest Stars:** 18,467 | **Latest Forks:** 1,601
+- **Last Seen on Trending:** 2026-12-01
+- **Total Appearances:** 21 (Daily: 5, Weekly: 16, Monthly: 0)
+- **Latest Stars:** 18,654 | **Latest Forks:** 1,593
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-01 | week | #12 | 1,105 stars this week | 18,654 | 1,593 |
 | 2026-11-30 | week | #12 | 1,190 stars this week | 18,467 | 1,601 |
 | 2026-11-29 | week | #12 | 1,285 stars this week | 18,351 | 1,606 |
 | 2026-11-28 | week | #12 | 1,375 stars this week | 18,233 | 1,590 |

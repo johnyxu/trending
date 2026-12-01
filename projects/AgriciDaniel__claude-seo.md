@@ -1,20 +1,21 @@
 # [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)
 
-> Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.
+> Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.
 
 ## 📊 Project Metadata
 
 - **Repository:** [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-10-26
-- **Last Seen on Trending:** 2026-11-30
-- **Total Appearances:** 33 (Daily: 1, Weekly: 10, Monthly: 22)
-- **Latest Stars:** 33,340 | **Latest Forks:** 4,024
+- **Last Seen on Trending:** 2026-12-01
+- **Total Appearances:** 34 (Daily: 1, Weekly: 10, Monthly: 23)
+- **Latest Stars:** 33,762 | **Latest Forks:** 4,063
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-01 | month | #14 | 8,860 stars this month | 33,762 | 4,063 |
 | 2026-11-30 | month | #14 | 9,620 stars this month | 33,340 | 4,024 |
 | 2026-11-29 | month | #14 | 10,084 stars this month | 33,120 | 3,996 |
 | 2026-11-28 | month | #14 | 10,462 stars this month | 32,903 | 3,988 |

@@ -7,14 +7,15 @@
 - **Repository:** [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-11-20
-- **Last Seen on Trending:** 2026-11-30
-- **Total Appearances:** 11 (Daily: 0, Weekly: 0, Monthly: 11)
-- **Latest Stars:** 10,433 | **Latest Forks:** 1,713
+- **Last Seen on Trending:** 2026-12-01
+- **Total Appearances:** 12 (Daily: 0, Weekly: 0, Monthly: 12)
+- **Latest Stars:** 10,830 | **Latest Forks:** 1,746
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-01 | month | #7 | 6,570 stars this month | 10,830 | 1,746 |
 | 2026-11-30 | month | #7 | 6,697 stars this month | 10,433 | 1,713 |
 | 2026-11-29 | month | #7 | 6,628 stars this month | 10,161 | 1,683 |
 | 2026-11-28 | month | #7 | 6,548 stars this month | 9,905 | 1,657 |

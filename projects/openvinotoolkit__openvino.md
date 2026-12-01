@@ -7,14 +7,15 @@
 - **Repository:** [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)
 - **Primary Language:** `C++`
 - **First Seen on Trending:** 2026-11-19
-- **Last Seen on Trending:** 2026-11-30
-- **Total Appearances:** 12 (Daily: 12, Weekly: 0, Monthly: 0)
-- **Latest Stars:** 13,181 | **Latest Forks:** 3,929
+- **Last Seen on Trending:** 2026-12-01
+- **Total Appearances:** 13 (Daily: 13, Weekly: 0, Monthly: 0)
+- **Latest Stars:** 13,388 | **Latest Forks:** 4,006
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-01 | today | #8 | 143 stars today | 13,388 | 4,006 |
 | 2026-11-30 | today | #8 | 101 stars today | 13,181 | 3,929 |
 | 2026-11-29 | today | #8 | 113 stars today | 13,050 | 3,871 |
 | 2026-11-28 | today | #8 | 151 stars today | 12,967 | 3,812 |

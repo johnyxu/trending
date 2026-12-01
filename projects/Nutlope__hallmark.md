@@ -7,14 +7,15 @@
 - **Repository:** [Nutlope/hallmark](https://github.com/Nutlope/hallmark)
 - **Primary Language:** `CSS`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-11-30
-- **Total Appearances:** 68 (Daily: 5, Weekly: 10, Monthly: 53)
-- **Latest Stars:** 63,050 | **Latest Forks:** 3,493
+- **Last Seen on Trending:** 2026-12-01
+- **Total Appearances:** 69 (Daily: 5, Weekly: 10, Monthly: 54)
+- **Latest Stars:** 63,941 | **Latest Forks:** 3,557
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-01 | month | #1 | 20,258 stars this month | 63,941 | 3,557 |
 | 2026-11-30 | month | #1 | 21,544 stars this month | 63,050 | 3,493 |
 | 2026-11-29 | month | #1 | 22,657 stars this month | 62,565 | 3,454 |
 | 2026-11-28 | month | #1 | 24,421 stars this month | 62,142 | 3,416 |
