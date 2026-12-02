@@ -7,14 +7,15 @@
 - **Repository:** [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-09-08
-- **Last Seen on Trending:** 2026-12-01
-- **Total Appearances:** 106 (Daily: 5, Weekly: 38, Monthly: 63)
-- **Latest Stars:** 93,703 | **Latest Forks:** 8,778
+- **Last Seen on Trending:** 2026-12-03
+- **Total Appearances:** 107 (Daily: 5, Weekly: 38, Monthly: 64)
+- **Latest Stars:** 94,612 | **Latest Forks:** 8,881
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-03 | month | #16 | 17,361 stars this month | 94,612 | 8,881 |
 | 2026-12-01 | month | #16 | 17,156 stars this month | 93,703 | 8,778 |
 | 2026-11-30 | month | #16 | 17,617 stars this month | 92,799 | 8,673 |
 | 2026-11-29 | month | #16 | 17,828 stars this month | 92,150 | 8,599 |

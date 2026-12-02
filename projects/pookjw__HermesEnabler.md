@@ -7,14 +7,15 @@
 - **Repository:** [pookjw/HermesEnabler](https://github.com/pookjw/HermesEnabler)
 - **Primary Language:** `Objective-C`
 - **First Seen on Trending:** 2026-11-13
-- **Last Seen on Trending:** 2026-12-01
-- **Total Appearances:** 13 (Daily: 1, Weekly: 12, Monthly: 0)
-- **Latest Stars:** 2,715 | **Latest Forks:** 216
+- **Last Seen on Trending:** 2026-12-03
+- **Total Appearances:** 14 (Daily: 1, Weekly: 13, Monthly: 0)
+- **Latest Stars:** 2,754 | **Latest Forks:** 218
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-03 | week | #11 | 253 stars this week | 2,754 | 218 |
 | 2026-12-01 | week | #11 | 259 stars this week | 2,715 | 216 |
 | 2026-11-30 | week | #11 | 251 stars this week | 2,642 | 213 |
 | 2026-11-29 | week | #11 | 277 stars this week | 2,607 | 207 |

@@ -1,20 +1,22 @@
 # [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
 
-> Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+> Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
 
 ## 📊 Project Metadata
 
 - **Repository:** [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-11-17
-- **Last Seen on Trending:** 2026-12-01
-- **Total Appearances:** 25 (Daily: 1, Weekly: 12, Monthly: 12)
-- **Latest Stars:** 13,214 | **Latest Forks:** 1,050
+- **Last Seen on Trending:** 2026-12-03
+- **Total Appearances:** 27 (Daily: 1, Weekly: 13, Monthly: 13)
+- **Latest Stars:** 13,633 | **Latest Forks:** 1,084
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-03 | month | #18 | 9,066 stars this month | 13,633 | 1,084 |
+| 2026-12-03 | week | #15 | 2,804 stars this week | 13,633 | 1,084 |
 | 2026-12-01 | month | #18 | 8,776 stars this month | 13,214 | 1,050 |
 | 2026-12-01 | week | #15 | 2,904 stars this week | 13,214 | 1,050 |
 | 2026-11-30 | month | #18 | 8,756 stars this month | 12,710 | 1,036 |
