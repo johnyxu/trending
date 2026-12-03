@@ -1,20 +1,22 @@
 # [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
-> AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+> The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 ## 📊 Project Metadata
 
 - **Repository:** [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-12-03
-- **Total Appearances:** 35 (Daily: 21, Weekly: 14, Monthly: 0)
-- **Latest Stars:** 79,410 | **Latest Forks:** 7,231
+- **Last Seen on Trending:** 2026-12-04
+- **Total Appearances:** 37 (Daily: 22, Weekly: 15, Monthly: 0)
+- **Latest Stars:** 80,178 | **Latest Forks:** 7,380
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-04 | week | #6 | 4,684 stars this week | 80,178 | 7,380 |
+| 2026-12-04 | today | #10 | 687 stars today | 80,178 | 7,380 |
 | 2026-12-03 | week | #6 | 4,939 stars this week | 79,410 | 7,231 |
 | 2026-12-03 | today | #10 | 691 stars today | 79,410 | 7,231 |
 | 2026-12-01 | week | #6 | 4,887 stars this week | 78,562 | 7,097 |

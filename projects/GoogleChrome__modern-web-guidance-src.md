@@ -7,14 +7,15 @@
 - **Repository:** [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-11-12
-- **Last Seen on Trending:** 2026-12-03
-- **Total Appearances:** 21 (Daily: 5, Weekly: 16, Monthly: 0)
-- **Latest Stars:** 12,369 | **Latest Forks:** 807
+- **Last Seen on Trending:** 2026-12-04
+- **Total Appearances:** 22 (Daily: 5, Weekly: 17, Monthly: 0)
+- **Latest Stars:** 12,504 | **Latest Forks:** 756
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-04 | week | #3 | 1,420 stars this week | 12,504 | 756 |
 | 2026-12-03 | week | #3 | 1,487 stars this week | 12,369 | 807 |
 | 2026-12-01 | week | #3 | 1,547 stars this week | 12,143 | 798 |
 | 2026-11-30 | week | #3 | 1,662 stars this week | 11,802 | 828 |
