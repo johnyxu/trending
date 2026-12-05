@@ -7,14 +7,16 @@
 - **Repository:** [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-11-16
-- **Last Seen on Trending:** 2026-12-04
-- **Total Appearances:** 48 (Daily: 18, Weekly: 16, Monthly: 14)
-- **Latest Stars:** 16,078 | **Latest Forks:** 1,843
+- **Last Seen on Trending:** 2026-12-05
+- **Total Appearances:** 50 (Daily: 18, Weekly: 17, Monthly: 15)
+- **Latest Stars:** 16,508 | **Latest Forks:** 1,904
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-05 | month | #3 | 7,782 stars this month | 16,508 | 1,904 |
+| 2026-12-05 | week | #10 | 2,963 stars this week | 16,508 | 1,904 |
 | 2026-12-04 | month | #16 | 6,906 stars this month | 16,078 | 1,843 |
 | 2026-12-04 | week | #2 | 2,668 stars this week | 16,078 | 1,843 |
 | 2026-12-04 | today | #11 | 493 stars today | 16,078 | 1,843 |

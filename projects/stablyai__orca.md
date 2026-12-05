@@ -1,20 +1,21 @@
 # [stablyai/orca](https://github.com/stablyai/orca)
 
-> Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime.
+> Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 ## 📊 Project Metadata
 
 - **Repository:** [stablyai/orca](https://github.com/stablyai/orca)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-10-28
-- **Total Appearances:** 50 (Daily: 7, Weekly: 21, Monthly: 22)
-- **Latest Stars:** 108,081 | **Latest Forks:** 6,837
+- **Last Seen on Trending:** 2026-12-05
+- **Total Appearances:** 51 (Daily: 7, Weekly: 22, Monthly: 22)
+- **Latest Stars:** 156,672 | **Latest Forks:** 10,063
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-05 | week | #11 | 14,211 stars this week | 156,672 | 10,063 |
 | 2026-10-28 | week | #9 | 8,802 stars this week | 108,081 | 6,837 |
 | 2026-10-27 | week | #5 | 9,241 stars this week | 107,092 | 6,753 |
 | 2026-10-26 | week | #5 | 9,622 stars this week | 105,798 | 6,691 |

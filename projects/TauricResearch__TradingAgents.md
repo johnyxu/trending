@@ -1,20 +1,21 @@
 # [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
 
-> TradingAgents: Multi-Agents LLM Financial Trading Framework
+> TradingAgents: Towards Agentic Finance Research
 
 ## 📊 Project Metadata
 
 - **Repository:** [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
-- **Primary Language:** `Python`
+- **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-08-09
-- **Last Seen on Trending:** 2026-11-04
-- **Total Appearances:** 19 (Daily: 8, Weekly: 11, Monthly: 0)
-- **Latest Stars:** 120,375 | **Latest Forks:** 23,010
+- **Last Seen on Trending:** 2026-12-05
+- **Total Appearances:** 20 (Daily: 9, Weekly: 11, Monthly: 0)
+- **Latest Stars:** 125,195 | **Latest Forks:** 23,938
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-05 | today | #11 | 215 stars today | 125,195 | 23,938 |
 | 2026-11-04 | week | #14 | 3,336 stars this week | 120,375 | 23,010 |
 | 2026-11-03 | week | #13 | 4,603 stars this week | 120,014 | 22,951 |
 | 2026-11-02 | week | #11 | 5,432 stars this week | 119,549 | 22,868 |

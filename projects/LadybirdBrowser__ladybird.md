@@ -5,16 +5,17 @@
 ## 📊 Project Metadata
 
 - **Repository:** [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)
-- **Primary Language:** `C++`
+- **Primary Language:** `Rust`
 - **First Seen on Trending:** 2026-08-09
-- **Last Seen on Trending:** 2026-08-15
-- **Total Appearances:** 6 (Daily: 2, Weekly: 4, Monthly: 0)
-- **Latest Stars:** 65,624 | **Latest Forks:** 3,131
+- **Last Seen on Trending:** 2026-12-05
+- **Total Appearances:** 7 (Daily: 2, Weekly: 4, Monthly: 1)
+- **Latest Stars:** 70,462 | **Latest Forks:** 3,392
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-05 | month | #18 | 3,790 stars this month | 70,462 | 3,392 |
 | 2026-08-15 | week | #14 | 775 stars this week | 65,624 | 3,131 |
 | 2026-08-14 | week | #11 | 743 stars this week | 65,550 | 3,132 |
 | 2026-08-13 | week | #13 | 679 stars this week | 65,479 | 3,129 |
