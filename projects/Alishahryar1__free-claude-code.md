@@ -7,14 +7,15 @@
 - **Repository:** [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-08-04
-- **Last Seen on Trending:** 2026-11-13
-- **Total Appearances:** 10 (Daily: 6, Weekly: 4, Monthly: 0)
-- **Latest Stars:** 69,364 | **Latest Forks:** 10,768
+- **Last Seen on Trending:** 2026-12-06
+- **Total Appearances:** 11 (Daily: 7, Weekly: 4, Monthly: 0)
+- **Latest Stars:** 77,365 | **Latest Forks:** 12,101
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-06 | today | #10 | 397 stars today | 77,365 | 12,101 |
 | 2026-11-13 | today | #12 | 415 stars today | 69,364 | 10,768 |
 | 2026-10-13 | today | #9 | 626 stars today | 59,249 | 9,330 |
 | 2026-08-31 | week | #15 | 4,324 stars this week | 51,929 | 8,363 |

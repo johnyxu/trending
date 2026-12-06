@@ -1,20 +1,21 @@
 # [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
-> Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4, MiniMax-H3, Gemma 4, FLUX and more.
+> Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 
 ## 📊 Project Metadata
 
 - **Repository:** [unslothai/unsloth](https://github.com/unslothai/unsloth)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-08-14
-- **Last Seen on Trending:** 2026-09-09
-- **Total Appearances:** 11 (Daily: 4, Weekly: 6, Monthly: 1)
-- **Latest Stars:** 75,869 | **Latest Forks:** 6,900
+- **Last Seen on Trending:** 2026-12-06
+- **Total Appearances:** 12 (Daily: 5, Weekly: 6, Monthly: 1)
+- **Latest Stars:** 81,261 | **Latest Forks:** 7,679
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-06 | today | #3 | 181 stars today | 81,261 | 7,679 |
 | 2026-09-09 | month | #23 | 6,357 stars this month | 75,869 | 6,900 |
 | 2026-08-22 | week | #15 | 3,300 stars this week | 74,256 | 6,713 |
 | 2026-08-21 | week | #14 | 3,338 stars this week | 74,090 | 6,695 |

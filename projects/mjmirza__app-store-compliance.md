@@ -7,14 +7,15 @@
 - **Repository:** [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)
 - **Primary Language:** `Shell`
 - **First Seen on Trending:** 2026-11-20
-- **Last Seen on Trending:** 2026-12-04
-- **Total Appearances:** 14 (Daily: 14, Weekly: 0, Monthly: 0)
-- **Latest Stars:** 10,923 | **Latest Forks:** 888
+- **Last Seen on Trending:** 2026-12-06
+- **Total Appearances:** 15 (Daily: 14, Weekly: 1, Monthly: 0)
+- **Latest Stars:** 11,257 | **Latest Forks:** 956
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-06 | week | #13 | 3,008 stars this week | 11,257 | 956 |
 | 2026-12-04 | today | #12 | 399 stars today | 10,923 | 888 |
 | 2026-12-03 | today | #12 | 395 stars today | 10,493 | 875 |
 | 2026-12-01 | today | #12 | 538 stars today | 9,980 | 844 |
