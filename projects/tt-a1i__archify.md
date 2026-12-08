@@ -1,20 +1,21 @@
 # [tt-a1i/archify](https://github.com/tt-a1i/archify)
 
-> Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more.
+> Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 
 ## 📊 Project Metadata
 
 - **Repository:** [tt-a1i/archify](https://github.com/tt-a1i/archify)
 - **Primary Language:** `JavaScript`
 - **First Seen on Trending:** 2026-08-03
-- **Last Seen on Trending:** 2026-10-08
-- **Total Appearances:** 79 (Daily: 6, Weekly: 19, Monthly: 54)
-- **Latest Stars:** 79,261 | **Latest Forks:** 5,315
+- **Last Seen on Trending:** 2026-12-08
+- **Total Appearances:** 80 (Daily: 7, Weekly: 19, Monthly: 54)
+- **Latest Stars:** 105,856 | **Latest Forks:** 7,322
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-08 | today | #15 | 712 stars today | 105,856 | 7,322 |
 | 2026-10-08 | month | #21 | 27,502 stars this month | 79,261 | 5,315 |
 | 2026-10-07 | month | #13 | 28,776 stars this month | 78,700 | 5,295 |
 | 2026-10-06 | month | #11 | 29,482 stars this month | 78,152 | 5,250 |

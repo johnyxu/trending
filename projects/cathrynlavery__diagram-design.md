@@ -7,14 +7,15 @@
 - **Repository:** [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
 - **Primary Language:** `HTML`
 - **First Seen on Trending:** 2026-08-13
-- **Last Seen on Trending:** 2026-12-07
-- **Total Appearances:** 73 (Daily: 32, Weekly: 24, Monthly: 17)
-- **Latest Stars:** 79,979 | **Latest Forks:** 5,615
+- **Last Seen on Trending:** 2026-12-08
+- **Total Appearances:** 74 (Daily: 32, Weekly: 25, Monthly: 17)
+- **Latest Stars:** 80,533 | **Latest Forks:** 5,551
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-08 | week | #9 | 4,403 stars this week | 80,533 | 5,551 |
 | 2026-12-07 | week | #10 | 4,658 stars this week | 79,979 | 5,615 |
 | 2026-12-06 | week | #6 | 4,816 stars this week | 79,595 | 5,586 |
 | 2026-12-05 | week | #7 | 4,880 stars this week | 79,222 | 5,547 |

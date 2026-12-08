@@ -1,20 +1,21 @@
 # [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 
-> Open source inference engine for the hardware you already own. Profiles your machine, recommends the best open models for it, and tunes them for your exact hardware. Works on Apple Silicon, NVIDIA, AMD, or nothing but a CPU.
+> Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
 ## 📊 Project Metadata
 
 - **Repository:** [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 - **Primary Language:** `Rust`
 - **First Seen on Trending:** 2026-09-04
-- **Last Seen on Trending:** 2026-09-29
-- **Total Appearances:** 15 (Daily: 4, Weekly: 3, Monthly: 8)
-- **Latest Stars:** 5,404 | **Latest Forks:** 385
+- **Last Seen on Trending:** 2026-12-08
+- **Total Appearances:** 16 (Daily: 5, Weekly: 3, Monthly: 8)
+- **Latest Stars:** 12,178 | **Latest Forks:** 1,004
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-08 | today | #7 | 1,026 stars today | 12,178 | 1,004 |
 | 2026-09-29 | month | #8 | 3,856 stars this month | 5,404 | 385 |
 | 2026-09-28 | month | #10 | 3,743 stars this month | 5,270 | 378 |
 | 2026-09-27 | month | #8 | 3,675 stars this month | 5,175 | 376 |
