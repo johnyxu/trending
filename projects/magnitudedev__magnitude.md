@@ -7,14 +7,16 @@
 - **Repository:** [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 - **Primary Language:** `Rust`
 - **First Seen on Trending:** 2026-09-04
-- **Last Seen on Trending:** 2026-12-08
-- **Total Appearances:** 16 (Daily: 5, Weekly: 3, Monthly: 8)
-- **Latest Stars:** 12,178 | **Latest Forks:** 1,004
+- **Last Seen on Trending:** 2026-12-09
+- **Total Appearances:** 18 (Daily: 6, Weekly: 4, Monthly: 8)
+- **Latest Stars:** 13,611 | **Latest Forks:** 1,149
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-09 | week | #7 | 3,172 stars this week | 13,611 | 1,149 |
+| 2026-12-09 | today | #11 | 1,409 stars today | 13,611 | 1,149 |
 | 2026-12-08 | today | #7 | 1,026 stars today | 12,178 | 1,004 |
 | 2026-09-29 | month | #8 | 3,856 stars this month | 5,404 | 385 |
 | 2026-09-28 | month | #10 | 3,743 stars this month | 5,270 | 378 |

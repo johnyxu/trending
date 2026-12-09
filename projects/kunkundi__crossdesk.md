@@ -7,13 +7,14 @@
 - **Repository:** [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
 - **Primary Language:** `C++`
 - **First Seen on Trending:** 2026-12-07
-- **Last Seen on Trending:** 2026-12-08
-- **Total Appearances:** 2 (Daily: 0, Weekly: 2, Monthly: 0)
-- **Latest Stars:** 12,565 | **Latest Forks:** 1,393
+- **Last Seen on Trending:** 2026-12-09
+- **Total Appearances:** 3 (Daily: 0, Weekly: 3, Monthly: 0)
+- **Latest Stars:** 12,871 | **Latest Forks:** 1,412
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-09 | week | #11 | 2,514 stars this week | 12,871 | 1,412 |
 | 2026-12-08 | week | #6 | 2,738 stars this week | 12,565 | 1,393 |
 | 2026-12-07 | week | #9 | 2,822 stars this week | 12,114 | 1,349 |

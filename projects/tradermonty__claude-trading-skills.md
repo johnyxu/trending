@@ -7,14 +7,15 @@
 - **Repository:** [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-11-14
-- **Last Seen on Trending:** 2026-12-08
-- **Total Appearances:** 24 (Daily: 4, Weekly: 16, Monthly: 4)
-- **Latest Stars:** 10,213 | **Latest Forks:** 1,536
+- **Last Seen on Trending:** 2026-12-09
+- **Total Appearances:** 25 (Daily: 4, Weekly: 16, Monthly: 5)
+- **Latest Stars:** 10,329 | **Latest Forks:** 1,543
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-09 | month | #11 | 6,588 stars this month | 10,329 | 1,543 |
 | 2026-12-08 | month | #10 | 6,495 stars this month | 10,213 | 1,536 |
 | 2026-12-07 | month | #10 | 6,372 stars this month | 10,090 | 1,556 |
 | 2026-12-06 | month | #11 | 6,238 stars this month | 9,931 | 1,545 |

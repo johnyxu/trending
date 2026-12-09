@@ -7,14 +7,15 @@
 - **Repository:** [ruvnet/ruflo](https://github.com/ruvnet/ruflo)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-08-22
-- **Last Seen on Trending:** 2026-10-31
-- **Total Appearances:** 27 (Daily: 11, Weekly: 16, Monthly: 0)
-- **Latest Stars:** 80,303 | **Latest Forks:** 9,417
+- **Last Seen on Trending:** 2026-12-09
+- **Total Appearances:** 28 (Daily: 12, Weekly: 16, Monthly: 0)
+- **Latest Stars:** 83,517 | **Latest Forks:** 9,870
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-09 | today | #4 | 129 stars today | 83,517 | 9,870 |
 | 2026-10-31 | week | #13 | 1,723 stars this week | 80,303 | 9,417 |
 | 2026-10-30 | week | #12 | 1,854 stars this week | 80,153 | 9,400 |
 | 2026-10-29 | week | #9 | 1,930 stars this week | 79,983 | 9,382 |

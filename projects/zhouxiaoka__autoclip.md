@@ -7,14 +7,15 @@
 - **Repository:** [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-09-22
-- **Last Seen on Trending:** 2026-12-08
-- **Total Appearances:** 19 (Daily: 15, Weekly: 4, Monthly: 0)
-- **Latest Stars:** 23,143 | **Latest Forks:** 3,041
+- **Last Seen on Trending:** 2026-12-09
+- **Total Appearances:** 20 (Daily: 15, Weekly: 5, Monthly: 0)
+- **Latest Stars:** 23,454 | **Latest Forks:** 3,028
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-09 | week | #12 | 3,360 stars this week | 23,454 | 3,028 |
 | 2026-12-08 | week | #7 | 3,834 stars this week | 23,143 | 3,041 |
 | 2026-12-07 | week | #5 | 4,162 stars this week | 22,728 | 3,130 |
 | 2026-12-06 | week | #5 | 4,478 stars this week | 22,383 | 3,110 |
