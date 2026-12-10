@@ -7,14 +7,15 @@
 - **Repository:** [unslothai/unsloth](https://github.com/unslothai/unsloth)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-08-14
-- **Last Seen on Trending:** 2026-12-09
-- **Total Appearances:** 15 (Daily: 8, Weekly: 6, Monthly: 1)
-- **Latest Stars:** 82,616 | **Latest Forks:** 7,952
+- **Last Seen on Trending:** 2026-12-10
+- **Total Appearances:** 16 (Daily: 9, Weekly: 6, Monthly: 1)
+- **Latest Stars:** 83,068 | **Latest Forks:** 7,990
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-10 | today | #3 | 344 stars today | 83,068 | 7,990 |
 | 2026-12-09 | today | #13 | 465 stars today | 82,616 | 7,952 |
 | 2026-12-08 | today | #8 | 483 stars today | 82,256 | 7,903 |
 | 2026-12-07 | today | #9 | 476 stars today | 81,721 | 7,744 |

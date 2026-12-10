@@ -1,20 +1,21 @@
 # [mksglu/context-mode](https://github.com/mksglu/context-mode)
 
-> Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+> Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 
 ## 📊 Project Metadata
 
 - **Repository:** [mksglu/context-mode](https://github.com/mksglu/context-mode)
-- **Primary Language:** `TypeScript`
+- **Primary Language:** `JavaScript`
 - **First Seen on Trending:** 2026-09-08
-- **Last Seen on Trending:** 2026-11-04
-- **Total Appearances:** 69 (Daily: 12, Weekly: 21, Monthly: 36)
-- **Latest Stars:** 33,397 | **Latest Forks:** 2,299
+- **Last Seen on Trending:** 2026-12-10
+- **Total Appearances:** 70 (Daily: 13, Weekly: 21, Monthly: 36)
+- **Latest Stars:** 35,603 | **Latest Forks:** 2,448
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-10 | today | #6 | 114 stars today | 35,603 | 2,448 |
 | 2026-11-04 | month | #14 | 8,397 stars this month | 33,397 | 2,299 |
 | 2026-11-03 | month | #16 | 8,531 stars this month | 33,300 | 2,295 |
 | 2026-11-02 | month | #12 | 8,666 stars this month | 33,167 | 2,286 |
