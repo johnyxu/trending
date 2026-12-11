@@ -7,14 +7,15 @@
 - **Repository:** [Niko1221/Strata](https://github.com/Niko1221/Strata)
 - **Primary Language:** `C++`
 - **First Seen on Trending:** 2026-12-06
-- **Last Seen on Trending:** 2026-12-10
-- **Total Appearances:** 4 (Daily: 3, Weekly: 1, Monthly: 0)
-- **Latest Stars:** 59,344 | **Latest Forks:** 6,860
+- **Last Seen on Trending:** 2026-12-11
+- **Total Appearances:** 5 (Daily: 3, Weekly: 2, Monthly: 0)
+- **Latest Stars:** 60,236 | **Latest Forks:** 6,953
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-11 | week | #4 | 9,398 stars this week | 60,236 | 6,953 |
 | 2026-12-10 | week | #6 | 8,593 stars this week | 59,344 | 6,860 |
 | 2026-12-08 | today | #2 | 2,852 stars today | 56,835 | 6,588 |
 | 2026-12-07 | today | #1 | 1,170 stars today | 54,291 | 6,247 |

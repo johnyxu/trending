@@ -1,0 +1,18 @@
+# [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
+
+> A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
+
+## 📊 Project Metadata
+
+- **Repository:** [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
+- **Primary Language:** `JavaScript`
+- **First Seen on Trending:** 2026-12-11
+- **Last Seen on Trending:** 2026-12-11
+- **Total Appearances:** 1 (Daily: 0, Weekly: 0, Monthly: 1)
+- **Latest Stars:** 28,181 | **Latest Forks:** 3,755
+
+## 📈 Trending History
+
+| Date | Range | Rank | Period Stars | Total Stars | Forks |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-11 | month | #8 | 13,554 stars this month | 28,181 | 3,755 |

@@ -7,14 +7,15 @@
 - **Repository:** [obra/superpowers](https://github.com/obra/superpowers)
 - **Primary Language:** `Shell`
 - **First Seen on Trending:** 2026-08-05
-- **Last Seen on Trending:** 2026-12-10
-- **Total Appearances:** 69 (Daily: 42, Weekly: 21, Monthly: 6)
-- **Latest Stars:** 335,731 | **Latest Forks:** 29,976
+- **Last Seen on Trending:** 2026-12-11
+- **Total Appearances:** 70 (Daily: 42, Weekly: 21, Monthly: 7)
+- **Latest Stars:** 336,211 | **Latest Forks:** 30,031
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-11 | month | #16 | 24,535 stars this month | 336,211 | 30,031 |
 | 2026-12-10 | month | #12 | 24,598 stars this month | 335,731 | 29,976 |
 | 2026-12-09 | month | #14 | 24,572 stars this month | 335,135 | 29,929 |
 | 2026-12-08 | month | #12 | 24,541 stars this month | 334,623 | 29,899 |

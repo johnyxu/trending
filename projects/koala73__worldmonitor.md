@@ -1,20 +1,21 @@
 # [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
 
-> Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface
+> Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 
 ## 📊 Project Metadata
 
 - **Repository:** [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-08-21
-- **Total Appearances:** 26 (Daily: 0, Weekly: 3, Monthly: 23)
-- **Latest Stars:** 83,475 | **Latest Forks:** 12,448
+- **Last Seen on Trending:** 2026-12-11
+- **Total Appearances:** 27 (Daily: 1, Weekly: 3, Monthly: 23)
+- **Latest Stars:** 92,615 | **Latest Forks:** 14,515
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-11 | today | #4 | 673 stars today | 92,615 | 14,515 |
 | 2026-08-21 | month | #16 | 21,531 stars this month | 83,475 | 12,448 |
 | 2026-08-20 | month | #7 | 21,286 stars this month | 83,207 | 12,413 |
 | 2026-08-19 | month | #5 | 21,062 stars this month | 82,959 | 12,378 |

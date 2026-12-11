@@ -1,0 +1,18 @@
+# [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)
+
+> Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
+
+## 📊 Project Metadata
+
+- **Repository:** [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)
+- **Primary Language:** `Python`
+- **First Seen on Trending:** 2026-12-11
+- **Last Seen on Trending:** 2026-12-11
+- **Total Appearances:** 1 (Daily: 1, Weekly: 0, Monthly: 0)
+- **Latest Stars:** 1,439 | **Latest Forks:** 489
+
+## 📈 Trending History
+
+| Date | Range | Rank | Period Stars | Total Stars | Forks |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-11 | today | #7 | 213 stars today | 1,439 | 489 |
