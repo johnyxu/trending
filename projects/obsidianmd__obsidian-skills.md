@@ -7,14 +7,15 @@
 - **Repository:** [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
 - **Primary Language:** `Shell`
 - **First Seen on Trending:** 2026-11-27
-- **Last Seen on Trending:** 2026-12-11
-- **Total Appearances:** 13 (Daily: 0, Weekly: 7, Monthly: 6)
-- **Latest Stars:** 58,043 | **Latest Forks:** 4,053
+- **Last Seen on Trending:** 2026-12-12
+- **Total Appearances:** 14 (Daily: 0, Weekly: 7, Monthly: 7)
+- **Latest Stars:** 58,266 | **Latest Forks:** 4,062
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-12 | month | #15 | 6,611 stars this month | 58,266 | 4,062 |
 | 2026-12-11 | month | #14 | 6,508 stars this month | 58,043 | 4,053 |
 | 2026-12-10 | month | #13 | 6,518 stars this month | 57,776 | 4,041 |
 | 2026-12-09 | month | #13 | 6,464 stars this month | 57,479 | 4,029 |

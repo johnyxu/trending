@@ -7,14 +7,15 @@
 - **Repository:** [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
 - **Primary Language:** `C++`
 - **First Seen on Trending:** 2026-12-05
-- **Last Seen on Trending:** 2026-12-11
-- **Total Appearances:** 8 (Daily: 4, Weekly: 4, Monthly: 0)
-- **Latest Stars:** 92,342 | **Latest Forks:** 39,881
+- **Last Seen on Trending:** 2026-12-12
+- **Total Appearances:** 9 (Daily: 4, Weekly: 5, Monthly: 0)
+- **Latest Stars:** 92,370 | **Latest Forks:** 39,862
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-12 | week | #15 | 1,547 stars this week | 92,370 | 39,862 |
 | 2026-12-11 | week | #13 | 1,566 stars this week | 92,342 | 39,881 |
 | 2026-12-10 | week | #9 | 1,541 stars this week | 92,295 | 39,871 |
 | 2026-12-09 | week | #8 | 1,486 stars this week | 92,234 | 39,855 |

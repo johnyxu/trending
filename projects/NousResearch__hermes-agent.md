@@ -7,14 +7,15 @@
 - **Repository:** [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-08-24
-- **Last Seen on Trending:** 2026-09-12
-- **Total Appearances:** 11 (Daily: 7, Weekly: 4, Monthly: 0)
-- **Latest Stars:** 244,602 | **Latest Forks:** 50,703
+- **Last Seen on Trending:** 2026-12-12
+- **Total Appearances:** 12 (Daily: 8, Weekly: 4, Monthly: 0)
+- **Latest Stars:** 270,829 | **Latest Forks:** 61,905
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-12 | today | #9 | 336 stars today | 270,829 | 61,905 |
 | 2026-09-12 | week | #18 | 3,481 stars this week | 244,602 | 50,703 |
 | 2026-09-11 | week | #13 | 3,769 stars this week | 244,207 | 50,520 |
 | 2026-09-10 | week | #7 | 4,114 stars this week | 243,856 | 50,338 |

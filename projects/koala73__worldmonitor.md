@@ -7,14 +7,16 @@
 - **Repository:** [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-12-11
-- **Total Appearances:** 27 (Daily: 1, Weekly: 3, Monthly: 23)
-- **Latest Stars:** 92,615 | **Latest Forks:** 14,515
+- **Last Seen on Trending:** 2026-12-12
+- **Total Appearances:** 29 (Daily: 2, Weekly: 4, Monthly: 23)
+- **Latest Stars:** 93,201 | **Latest Forks:** 14,662
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-12 | week | #16 | 1,372 stars this week | 93,201 | 14,662 |
+| 2026-12-12 | today | #7 | 608 stars today | 93,201 | 14,661 |
 | 2026-12-11 | today | #4 | 673 stars today | 92,615 | 14,515 |
 | 2026-08-21 | month | #16 | 21,531 stars this month | 83,475 | 12,448 |
 | 2026-08-20 | month | #7 | 21,286 stars this month | 83,207 | 12,413 |

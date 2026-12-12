@@ -7,12 +7,13 @@
 - **Repository:** [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
 - **Primary Language:** `JavaScript`
 - **First Seen on Trending:** 2026-12-11
-- **Last Seen on Trending:** 2026-12-11
-- **Total Appearances:** 1 (Daily: 0, Weekly: 0, Monthly: 1)
-- **Latest Stars:** 28,181 | **Latest Forks:** 3,755
+- **Last Seen on Trending:** 2026-12-12
+- **Total Appearances:** 2 (Daily: 0, Weekly: 0, Monthly: 2)
+- **Latest Stars:** 28,702 | **Latest Forks:** 3,814
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-12 | month | #8 | 13,685 stars this month | 28,702 | 3,814 |
 | 2026-12-11 | month | #8 | 13,554 stars this month | 28,181 | 3,755 |

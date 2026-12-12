@@ -7,14 +7,15 @@
 - **Repository:** [jundot/omlx](https://github.com/jundot/omlx)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-08-18
-- **Last Seen on Trending:** 2026-12-11
-- **Total Appearances:** 16 (Daily: 6, Weekly: 10, Monthly: 0)
-- **Latest Stars:** 25,434 | **Latest Forks:** 2,633
+- **Last Seen on Trending:** 2026-12-12
+- **Total Appearances:** 17 (Daily: 6, Weekly: 11, Monthly: 0)
+- **Latest Stars:** 25,534 | **Latest Forks:** 2,641
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-12 | week | #11 | 1,236 stars this week | 25,534 | 2,641 |
 | 2026-12-11 | week | #8 | 1,179 stars this week | 25,434 | 2,633 |
 | 2026-12-10 | week | #8 | 1,097 stars this week | 25,327 | 2,622 |
 | 2026-12-09 | week | #9 | 1,007 stars this week | 25,195 | 2,604 |

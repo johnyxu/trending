@@ -7,12 +7,13 @@
 - **Repository:** [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-12-10
-- **Last Seen on Trending:** 2026-12-10
-- **Total Appearances:** 1 (Daily: 1, Weekly: 0, Monthly: 0)
-- **Latest Stars:** 6,761 | **Latest Forks:** 979
+- **Last Seen on Trending:** 2026-12-12
+- **Total Appearances:** 2 (Daily: 1, Weekly: 1, Monthly: 0)
+- **Latest Stars:** 8,050 | **Latest Forks:** 1,130
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-12 | week | #13 | 3,083 stars this week | 8,050 | 1,130 |
 | 2026-12-10 | today | #7 | 504 stars today | 6,761 | 979 |
