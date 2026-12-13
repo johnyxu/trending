@@ -7,14 +7,15 @@
 - **Repository:** [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 - **Primary Language:** `JavaScript`
 - **First Seen on Trending:** 2026-08-26
-- **Last Seen on Trending:** 2026-12-12
-- **Total Appearances:** 50 (Daily: 19, Weekly: 12, Monthly: 19)
-- **Latest Stars:** 209,925 | **Latest Forks:** 12,303
+- **Last Seen on Trending:** 2026-12-13
+- **Total Appearances:** 51 (Daily: 20, Weekly: 12, Monthly: 19)
+- **Latest Stars:** 211,041 | **Latest Forks:** 12,604
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-13 | today | #10 | 1,109 stars today | 211,041 | 12,604 |
 | 2026-12-12 | today | #10 | 1,110 stars today | 209,925 | 12,303 |
 | 2026-12-11 | today | #10 | 645 stars today | 208,813 | 12,135 |
 | 2026-10-30 | month | #18 | 33,063 stars this month | 180,232 | 9,888 |

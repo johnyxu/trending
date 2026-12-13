@@ -7,14 +7,15 @@
 - **Repository:** [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-12-06
-- **Last Seen on Trending:** 2026-12-12
-- **Total Appearances:** 5 (Daily: 2, Weekly: 3, Monthly: 0)
-- **Latest Stars:** 4,444 | **Latest Forks:** 7,925
+- **Last Seen on Trending:** 2026-12-13
+- **Total Appearances:** 6 (Daily: 2, Weekly: 4, Monthly: 0)
+- **Latest Stars:** 4,638 | **Latest Forks:** 7,903
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-13 | week | #17 | 1,389 stars this week | 4,638 | 7,903 |
 | 2026-12-12 | week | #17 | 1,497 stars this week | 4,444 | 7,925 |
 | 2026-12-11 | week | #11 | 1,372 stars this week | 4,355 | 7,867 |
 | 2026-12-10 | week | #13 | 1,118 stars this week | 4,208 | 7,800 |

@@ -7,14 +7,15 @@
 - **Repository:** [Infisical/infisical](https://github.com/Infisical/infisical)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-12-05
-- **Last Seen on Trending:** 2026-12-12
-- **Total Appearances:** 8 (Daily: 4, Weekly: 4, Monthly: 0)
-- **Latest Stars:** 33,820 | **Latest Forks:** 2,936
+- **Last Seen on Trending:** 2026-12-13
+- **Total Appearances:** 9 (Daily: 4, Weekly: 5, Monthly: 0)
+- **Latest Stars:** 33,944 | **Latest Forks:** 2,820
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-13 | week | #8 | 2,254 stars this week | 33,944 | 2,820 |
 | 2026-12-12 | week | #8 | 2,684 stars this week | 33,820 | 2,936 |
 | 2026-12-11 | week | #9 | 2,610 stars this week | 33,710 | 2,931 |
 | 2026-12-10 | week | #10 | 2,562 stars this week | 33,574 | 2,926 |
