@@ -7,14 +7,15 @@
 - **Repository:** [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)
 - **Primary Language:** `Rust`
 - **First Seen on Trending:** 2026-08-18
-- **Last Seen on Trending:** 2026-09-13
-- **Total Appearances:** 10 (Daily: 2, Weekly: 5, Monthly: 3)
-- **Latest Stars:** 36,252 | **Latest Forks:** 2,291
+- **Last Seen on Trending:** 2026-12-14
+- **Total Appearances:** 11 (Daily: 3, Weekly: 5, Monthly: 3)
+- **Latest Stars:** 40,475 | **Latest Forks:** 2,814
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-14 | today | #7 | 202 stars today | 40,475 | 2,814 |
 | 2026-09-13 | month | #17 | 4,799 stars this month | 36,252 | 2,291 |
 | 2026-09-12 | month | #20 | 4,799 stars this month | 36,085 | 2,282 |
 | 2026-09-11 | month | #22 | 4,375 stars this month | 35,719 | 2,265 |

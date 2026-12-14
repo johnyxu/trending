@@ -7,14 +7,15 @@
 - **Repository:** [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-12-05
-- **Last Seen on Trending:** 2026-12-13
-- **Total Appearances:** 8 (Daily: 5, Weekly: 3, Monthly: 0)
-- **Latest Stars:** 11,345 | **Latest Forks:** 1,961
+- **Last Seen on Trending:** 2026-12-14
+- **Total Appearances:** 9 (Daily: 5, Weekly: 4, Monthly: 0)
+- **Latest Stars:** 12,756 | **Latest Forks:** 2,250
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-14 | week | #6 | 3,924 stars this week | 12,756 | 2,250 |
 | 2026-12-13 | week | #3 | 3,784 stars this week | 11,345 | 1,961 |
 | 2026-12-12 | week | #3 | 3,748 stars this week | 11,154 | 2,038 |
 | 2026-12-11 | week | #7 | 3,337 stars this week | 10,849 | 1,989 |

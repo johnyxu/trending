@@ -7,14 +7,15 @@
 - **Repository:** [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-12-07
-- **Last Seen on Trending:** 2026-12-09
-- **Total Appearances:** 3 (Daily: 3, Weekly: 0, Monthly: 0)
-- **Latest Stars:** 10,216 | **Latest Forks:** 983
+- **Last Seen on Trending:** 2026-12-14
+- **Total Appearances:** 4 (Daily: 3, Weekly: 1, Monthly: 0)
+- **Latest Stars:** 12,142 | **Latest Forks:** 1,042
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-14 | week | #2 | 5,251 stars this week | 12,142 | 1,042 |
 | 2026-12-09 | today | #3 | 1,709 stars today | 10,216 | 983 |
 | 2026-12-08 | today | #1 | 1,293 stars today | 9,306 | 878 |
 | 2026-12-07 | today | #8 | 2,723 stars today | 7,458 | 656 |

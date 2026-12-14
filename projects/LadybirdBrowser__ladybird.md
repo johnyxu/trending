@@ -7,14 +7,15 @@
 - **Repository:** [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)
 - **Primary Language:** `Rust`
 - **First Seen on Trending:** 2026-08-09
-- **Last Seen on Trending:** 2026-12-13
-- **Total Appearances:** 14 (Daily: 2, Weekly: 4, Monthly: 8)
-- **Latest Stars:** 71,539 | **Latest Forks:** 3,467
+- **Last Seen on Trending:** 2026-12-14
+- **Total Appearances:** 15 (Daily: 2, Weekly: 4, Monthly: 9)
+- **Latest Stars:** 71,663 | **Latest Forks:** 3,466
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-14 | month | #17 | 4,770 stars this month | 71,663 | 3,466 |
 | 2026-12-13 | month | #17 | 4,695 stars this month | 71,539 | 3,467 |
 | 2026-12-12 | month | #18 | 4,614 stars this month | 71,448 | 3,459 |
 | 2026-12-11 | month | #17 | 4,548 stars this month | 71,348 | 3,453 |

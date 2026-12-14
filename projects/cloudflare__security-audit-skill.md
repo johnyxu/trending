@@ -7,14 +7,15 @@
 - **Repository:** [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
 - **Primary Language:** `JavaScript`
 - **First Seen on Trending:** 2026-09-17
-- **Last Seen on Trending:** 2026-12-13
-- **Total Appearances:** 100 (Daily: 17, Weekly: 24, Monthly: 59)
-- **Latest Stars:** 86,527 | **Latest Forks:** 6,236
+- **Last Seen on Trending:** 2026-12-14
+- **Total Appearances:** 101 (Daily: 18, Weekly: 24, Monthly: 59)
+- **Latest Stars:** 87,380 | **Latest Forks:** 6,435
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-14 | today | #3 | 820 stars today | 87,380 | 6,435 |
 | 2026-12-13 | today | #6 | 1,416 stars today | 86,527 | 6,236 |
 | 2026-12-12 | today | #6 | 1,418 stars today | 85,817 | 5,958 |
 | 2026-12-11 | today | #2 | 453 stars today | 84,407 | 5,787 |

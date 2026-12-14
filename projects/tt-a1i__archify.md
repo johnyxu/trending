@@ -7,14 +7,15 @@
 - **Repository:** [tt-a1i/archify](https://github.com/tt-a1i/archify)
 - **Primary Language:** `JavaScript`
 - **First Seen on Trending:** 2026-08-03
-- **Last Seen on Trending:** 2026-12-10
-- **Total Appearances:** 81 (Daily: 7, Weekly: 20, Monthly: 54)
-- **Latest Stars:** 107,175 | **Latest Forks:** 7,418
+- **Last Seen on Trending:** 2026-12-14
+- **Total Appearances:** 82 (Daily: 7, Weekly: 21, Monthly: 54)
+- **Latest Stars:** 109,936 | **Latest Forks:** 7,594
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-14 | week | #19 | 5,253 stars this week | 109,936 | 7,594 |
 | 2026-12-10 | week | #14 | 4,378 stars this week | 107,175 | 7,418 |
 | 2026-12-08 | today | #15 | 712 stars today | 105,856 | 7,322 |
 | 2026-10-08 | month | #21 | 27,502 stars this month | 79,261 | 5,315 |
