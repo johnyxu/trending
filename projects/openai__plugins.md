@@ -7,14 +7,15 @@
 - **Repository:** [openai/plugins](https://github.com/openai/plugins)
 - **Primary Language:** `JavaScript`
 - **First Seen on Trending:** 2026-09-09
-- **Last Seen on Trending:** 2026-09-20
-- **Total Appearances:** 13 (Daily: 2, Weekly: 11, Monthly: 0)
-- **Latest Stars:** 7,031 | **Latest Forks:** 910
+- **Last Seen on Trending:** 2026-12-16
+- **Total Appearances:** 14 (Daily: 3, Weekly: 11, Monthly: 0)
+- **Latest Stars:** 8,972 | **Latest Forks:** 1,178
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-16 | today | #11 | 62 stars today | 8,972 | 1,178 |
 | 2026-09-20 | week | #18 | 522 stars this week | 7,031 | 910 |
 | 2026-09-19 | week | #11 | 542 stars this week | 6,972 | 902 |
 | 2026-09-18 | week | #7 | 564 stars this week | 6,911 | 900 |
