@@ -141,3 +141,4 @@
 2026-12-14T09:57:11+00:00 | date=2026-12-14 | status=scraped | today=12, week=19, month=17
 2026-12-15T15:59:10+00:00 | date=2026-12-16 | status=scraped | today=11, week=17, month=17
 2026-12-16T09:47:00+00:00 | date=2026-12-16 | status=skipped | already generated today; use --force to re-run
+2026-12-17T02:15:40+00:00 | date=2026-12-17 | status=scraped | today=12, week=18, month=17
