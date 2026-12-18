@@ -7,14 +7,16 @@
 - **Repository:** [mksglu/context-mode](https://github.com/mksglu/context-mode)
 - **Primary Language:** `JavaScript`
 - **First Seen on Trending:** 2026-09-08
-- **Last Seen on Trending:** 2026-12-17
-- **Total Appearances:** 80 (Daily: 18, Weekly: 26, Monthly: 36)
-- **Latest Stars:** 41,785 | **Latest Forks:** 2,757
+- **Last Seen on Trending:** 2026-12-18
+- **Total Appearances:** 82 (Daily: 18, Weekly: 27, Monthly: 37)
+- **Latest Stars:** 42,140 | **Latest Forks:** 2,777
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-18 | month | #15 | 8,015 stars this month | 42,140 | 2,777 |
+| 2026-12-18 | week | #3 | 6,461 stars this week | 42,140 | 2,777 |
 | 2026-12-17 | week | #1 | 6,499 stars this week | 41,785 | 2,757 |
 | 2026-12-16 | week | #1 | 4,998 stars this week | 40,935 | 2,706 |
 | 2026-12-16 | today | #7 | 970 stars today | 40,935 | 2,706 |

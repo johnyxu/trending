@@ -7,14 +7,15 @@
 - **Repository:** [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-12-10
-- **Last Seen on Trending:** 2026-12-17
-- **Total Appearances:** 5 (Daily: 2, Weekly: 3, Monthly: 0)
-- **Latest Stars:** 74,060 | **Latest Forks:** 9,164
+- **Last Seen on Trending:** 2026-12-18
+- **Total Appearances:** 6 (Daily: 2, Weekly: 4, Monthly: 0)
+- **Latest Stars:** 74,543 | **Latest Forks:** 9,221
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-18 | week | #13 | 6,103 stars this week | 74,543 | 9,221 |
 | 2026-12-17 | week | #14 | 7,890 stars this week | 74,060 | 9,164 |
 | 2026-12-16 | week | #10 | 8,313 stars this week | 73,580 | 9,131 |
 | 2026-12-14 | week | #17 | 7,709 stars this week | 72,823 | 9,129 |
