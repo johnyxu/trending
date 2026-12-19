@@ -7,14 +7,15 @@
 - **Repository:** [anthropics/skills](https://github.com/anthropics/skills)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-08-12
-- **Last Seen on Trending:** 2026-12-18
-- **Total Appearances:** 68 (Daily: 11, Weekly: 22, Monthly: 35)
-- **Latest Stars:** 209,090 | **Latest Forks:** 24,476
+- **Last Seen on Trending:** 2026-12-19
+- **Total Appearances:** 69 (Daily: 11, Weekly: 22, Monthly: 36)
+- **Latest Stars:** 209,524 | **Latest Forks:** 24,530
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-19 | month | #12 | 12,830 stars this month | 209,524 | 24,530 |
 | 2026-12-18 | month | #11 | 13,113 stars this month | 209,090 | 24,476 |
 | 2026-12-17 | month | #12 | 13,539 stars this month | 208,758 | 24,447 |
 | 2026-12-16 | month | #11 | 14,166 stars this month | 208,319 | 24,402 |

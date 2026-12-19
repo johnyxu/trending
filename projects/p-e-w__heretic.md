@@ -7,14 +7,15 @@
 - **Repository:** [p-e-w/heretic](https://github.com/p-e-w/heretic)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-08-30
-- **Last Seen on Trending:** 2026-12-18
-- **Total Appearances:** 29 (Daily: 5, Weekly: 11, Monthly: 13)
-- **Latest Stars:** 47,573 | **Latest Forks:** 10,091
+- **Last Seen on Trending:** 2026-12-19
+- **Total Appearances:** 30 (Daily: 5, Weekly: 11, Monthly: 14)
+- **Latest Stars:** 47,814 | **Latest Forks:** 10,247
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-19 | month | #8 | 6,113 stars this month | 47,814 | 10,247 |
 | 2026-12-18 | month | #8 | 6,440 stars this month | 47,573 | 10,091 |
 | 2026-12-17 | month | #6 | 6,845 stars this month | 47,420 | 9,997 |
 | 2026-12-16 | month | #3 | 6,743 stars this month | 47,239 | 9,889 |
