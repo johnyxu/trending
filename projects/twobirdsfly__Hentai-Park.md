@@ -7,14 +7,15 @@
 - **Repository:** [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-12-12
-- **Last Seen on Trending:** 2026-12-19
-- **Total Appearances:** 7 (Daily: 4, Weekly: 3, Monthly: 0)
-- **Latest Stars:** 19,889 | **Latest Forks:** 2,022
+- **Last Seen on Trending:** 2026-12-20
+- **Total Appearances:** 8 (Daily: 4, Weekly: 4, Monthly: 0)
+- **Latest Stars:** 20,429 | **Latest Forks:** 2,071
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-20 | week | #2 | 11,441 stars this week | 20,429 | 2,071 |
 | 2026-12-19 | week | #2 | 12,361 stars this week | 19,889 | 2,022 |
 | 2026-12-18 | week | #2 | 13,305 stars this week | 19,261 | 1,972 |
 | 2026-12-17 | week | #3 | 12,710 stars this week | 18,633 | 1,896 |

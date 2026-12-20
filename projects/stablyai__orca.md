@@ -7,14 +7,16 @@
 - **Repository:** [stablyai/orca](https://github.com/stablyai/orca)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-12-19
-- **Total Appearances:** 67 (Daily: 7, Weekly: 34, Monthly: 26)
-- **Latest Stars:** 194,502 | **Latest Forks:** 12,573
+- **Last Seen on Trending:** 2026-12-20
+- **Total Appearances:** 69 (Daily: 7, Weekly: 35, Monthly: 27)
+- **Latest Stars:** 196,716 | **Latest Forks:** 12,733
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-20 | month | #6 | 67,271 stars this month | 196,716 | 12,733 |
+| 2026-12-20 | week | #13 | 19,157 stars this week | 196,716 | 12,733 |
 | 2026-12-19 | month | #10 | 66,334 stars this month | 194,502 | 12,573 |
 | 2026-12-19 | week | #16 | 19,242 stars this week | 194,502 | 12,573 |
 | 2026-12-18 | month | #9 | 64,558 stars this month | 191,960 | 12,392 |

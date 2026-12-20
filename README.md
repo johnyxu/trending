@@ -4,9 +4,9 @@ Automated daily tracker, aggregator, and curated index for [GitHub Trending](htt
 
 ## 📊 Overview Statistics
 
-- **Unique Projects Tracked:** `656`
-- **Total Trending Snapshots:** `7118`
-- **Tracking Range:** `2026-07-30` ~ `2026-12-19`
+- **Unique Projects Tracked:** `661`
+- **Total Trending Snapshots:** `7166`
+- **Tracking Range:** `2026-07-30` ~ `2026-12-20`
 - **Archives Directory:** [`archives/`](archives/)
 - **Project Profiles Directory:** [`projects/`](projects/)
 
@@ -18,32 +18,32 @@ Repositories with the highest number of appearances on GitHub Trending across da
 
 | Rank | Repository | Language | Total Appearances | Latest Stars | Description |
 | :---: | :--- | :--- | :---: | :---: | :--- |
-| 1 | [cursor/plugins](projects/cursor__plugins.md) | `TypeScript` | **133** | 26,215 | Cursor plugin specification and official plugins |
-| 2 | [pingdotgg/t3code](projects/pingdotgg__t3code.md) | `TypeScript` | **125** | 104,937 | The best way to control Claude Code, Codex and more from any computer or phone |
+| 1 | [cursor/plugins](projects/cursor__plugins.md) | `TypeScript` | **134** | 26,436 | Cursor plugin specification and official plugins |
+| 2 | [pingdotgg/t3code](projects/pingdotgg__t3code.md) | `TypeScript` | **126** | 105,815 | The best way to control Claude Code, Codex and more from any computer or phone |
 | 3 | [heygen-com/hyperframes](projects/heygen-com__hyperframes.md) | `TypeScript` | **110** | 108,679 | Open-source AI video editor: edit your own footage, or create and remake any ... |
 | 4 | [cloudflare/security-audit-skill](projects/cloudflare__security-audit-skill.md) | `JavaScript` | **101** | 87,380 | A coding-agent skill for multi-phase security audits with independently verif... |
 | 5 | [debpalash/VoiceStudio](projects/debpalash__VoiceStudio.md) | `Python` | **98** | 110,724 | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cl... |
 | 6 | [affaan-m/ECC](projects/affaan-m__ECC.md) | `JavaScript` | **87** | 306,616 | The agent harness performance optimization system. Skills, instincts, memory,... |
 | 7 | [pbakaus/impeccable](projects/pbakaus__impeccable.md) | `Rust` | **87** | 121,494 | The design vocabulary for your coding agent. Steer with polish and bolder, re... |
-| 8 | [mksglu/context-mode](projects/mksglu__context-mode.md) | `JavaScript` | **84** | 42,517 | Free, local plugin that keeps tool output out of your coding agent's context ... |
-| 9 | [tt-a1i/archify](projects/tt-a1i__archify.md) | `JavaScript` | **83** | 110,753 | Turn any idea, plan, or codebase into an interactive diagram or one-page answ... |
-| 10 | [mattpocock/skills](projects/mattpocock__skills.md) | `Shell` | **82** | 352,063 | Skills for Real Engineers. Straight from my .agents directory. |
-| 11 | [obra/superpowers](projects/obra__superpowers.md) | `Shell` | **80** | 340,446 | An agentic skills framework & software development methodology that works. |
+| 8 | [mksglu/context-mode](projects/mksglu__context-mode.md) | `JavaScript` | **86** | 42,910 | Free, local plugin that keeps tool output out of your coding agent's context ... |
+| 9 | [mattpocock/skills](projects/mattpocock__skills.md) | `Shell` | **83** | 353,062 | Skills for Real Engineers. Straight from my .agents directory. |
+| 10 | [tt-a1i/archify](projects/tt-a1i__archify.md) | `JavaScript` | **83** | 110,753 | Turn any idea, plan, or codebase into an interactive diagram or one-page answ... |
+| 11 | [obra/superpowers](projects/obra__superpowers.md) | `Shell` | **81** | 340,902 | An agentic skills framework & software development methodology that works. |
 | 12 | [alibaba/open-code-review](projects/alibaba__open-code-review.md) | `Go` | **78** | 58,037 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architectur... |
 | 13 | [thedotmack/claude-mem](projects/thedotmack__claude-mem.md) | `TypeScript` | **77** | 121,579 | Persistent Context Across Sessions for Every Agent – Captures everything your... |
 | 14 | [cathrynlavery/diagram-design](projects/cathrynlavery__diagram-design.md) | `HTML` | **75** | 80,902 | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Fact... |
 | 15 | [ayghri/i-have-adhd](projects/ayghri__i-have-adhd.md) | `Python` | **74** | 55,811 | A skill to stop your coding agent from burying the answer. ADHD-friendly output. |
 | 16 | [anthropics/knowledge-work-plugins](projects/anthropics__knowledge-work-plugins.md) | `Python` | **74** | 36,451 | Open source repository of plugins primarily intended for knowledge workers to... |
 | 17 | [Nutlope/hallmark](projects/Nutlope__hallmark.md) | `CSS` | **73** | 68,414 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
-| 18 | [anthropics/skills](projects/anthropics__skills.md) | `Python` | **69** | 209,524 | Public repository for Agent Skills |
-| 19 | [stablyai/orca](projects/stablyai__orca.md) | `TypeScript` | **67** | 194,502 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Cod... |
-| 20 | [google-labs-code/stitch-skills](projects/google-labs-code__stitch-skills.md) | `TypeScript` | **66** | 18,431 | A library of Agent Skills designed to work with the Stitch MCP server. Each s... |
-| 21 | [mvanhorn/last30days-skill](projects/mvanhorn__last30days-skill.md) | `Python` | **57** | 85,670 | The #1 agentic social search engine. AI agent skill that researches any topic... |
+| 18 | [anthropics/skills](projects/anthropics__skills.md) | `Python` | **70** | 209,902 | Public repository for Agent Skills |
+| 19 | [stablyai/orca](projects/stablyai__orca.md) | `TypeScript` | **69** | 196,716 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Cod... |
+| 20 | [google-labs-code/stitch-skills](projects/google-labs-code__stitch-skills.md) | `TypeScript` | **67** | 18,499 | A library of Agent Skills designed to work with the Stitch MCP server. Each s... |
+| 21 | [mvanhorn/last30days-skill](projects/mvanhorn__last30days-skill.md) | `Python` | **58** | 85,909 | The #1 agentic social search engine. AI agent skill that researches any topic... |
 | 22 | [HKUDS/DeepTutor](projects/HKUDS__DeepTutor.md) | `Python` | **57** | 65,400 | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/ . |
-| 23 | [DietrichGebert/ponytail](projects/DietrichGebert__ponytail.md) | `JavaScript` | **55** | 215,433 | Makes your AI agent think like the laziest senior dev in the room. The best c... |
+| 23 | [DietrichGebert/ponytail](projects/DietrichGebert__ponytail.md) | `JavaScript` | **56** | 216,647 | Makes your AI agent think like the laziest senior dev in the room. The best c... |
 | 24 | [addyosmani/agent-skills](projects/addyosmani__agent-skills.md) | `JavaScript` | **55** | 118,695 | Production-grade engineering skills for AI coding agents. |
-| 25 | [THU-MAIC/OpenMAIC](projects/THU-MAIC__OpenMAIC.md) | `TypeScript` | **55** | 42,189 | Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learni... |
-| 26 | [HKUDS/CLI-Anything](projects/HKUDS__CLI-Anything.md) | `Python` | **54** | 74,622 | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianyth... |
+| 25 | [HKUDS/CLI-Anything](projects/HKUDS__CLI-Anything.md) | `Python` | **55** | 74,787 | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianyth... |
+| 26 | [THU-MAIC/OpenMAIC](projects/THU-MAIC__OpenMAIC.md) | `TypeScript` | **55** | 42,189 | Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learni... |
 | 27 | [NationalSecurityAgency/ghidra](projects/NationalSecurityAgency__ghidra.md) | `Java` | **53** | 99,641 | Ghidra is a software reverse engineering (SRE) framework |
 | 28 | [Tencent/WeKnora](projects/Tencent__WeKnora.md) | `Go` | **52** | 34,519 | Open-source LLM knowledge platform: turn raw documents into a queryable RAG, ... |
 | 29 | [paperclipai/paperclip](projects/paperclipai__paperclip.md) | `TypeScript` | **51** | 110,473 | The open-source app everyone uses to manage agents at work |
@@ -53,7 +53,7 @@ Repositories with the highest number of appearances on GitHub Trending across da
 
 ## 🗂 Browse by Programming Language
 
-[Python (200)](#python) | [TypeScript (141)](#typescript) | [Rust (61)](#rust) | [JavaScript (50)](#javascript) | [Go (45)](#go) | [C++ (24)](#cpp) | [Not Specified (20)](#not-specified) | [C (17)](#c) | [Shell (14)](#shell) | [Java (10)](#java) | [Swift (10)](#swift) | [HTML (8)](#html) | [Jupyter Notebook (7)](#jupyter-notebook) | [C# (7)](#csharp) | [Kotlin (6)](#kotlin)
+[Python (203)](#python) | [TypeScript (141)](#typescript) | [Rust (61)](#rust) | [JavaScript (51)](#javascript) | [Go (45)](#go) | [C++ (24)](#cpp) | [Not Specified (20)](#not-specified) | [C (17)](#c) | [Shell (14)](#shell) | [Swift (11)](#swift) | [Java (10)](#java) | [HTML (8)](#html) | [Jupyter Notebook (7)](#jupyter-notebook) | [C# (7)](#csharp) | [Kotlin (6)](#kotlin)
 
 ### Python
 
@@ -62,25 +62,25 @@ Repositories with the highest number of appearances on GitHub Trending across da
 | [debpalash/VoiceStudio](projects/debpalash__VoiceStudio.md) | **98** | 110,724 | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voi... |
 | [ayghri/i-have-adhd](projects/ayghri__i-have-adhd.md) | **74** | 55,811 | A skill to stop your coding agent from burying the answer. ADHD-friendly... |
 | [anthropics/knowledge-work-plugins](projects/anthropics__knowledge-work-plugins.md) | **74** | 36,451 | Open source repository of plugins primarily intended for knowledge worke... |
-| [anthropics/skills](projects/anthropics__skills.md) | **69** | 209,524 | Public repository for Agent Skills |
-| [mvanhorn/last30days-skill](projects/mvanhorn__last30days-skill.md) | **57** | 85,670 | The #1 agentic social search engine. AI agent skill that researches any ... |
+| [anthropics/skills](projects/anthropics__skills.md) | **70** | 209,902 | Public repository for Agent Skills |
+| [mvanhorn/last30days-skill](projects/mvanhorn__last30days-skill.md) | **58** | 85,909 | The #1 agentic social search engine. AI agent skill that researches any ... |
 | [HKUDS/DeepTutor](projects/HKUDS__DeepTutor.md) | **57** | 65,400 | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/ . |
-| [HKUDS/CLI-Anything](projects/HKUDS__CLI-Anything.md) | **54** | 74,622 | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://cli... |
-| [elementalsouls/Claude-BugHunter](projects/elementalsouls__Claude-BugHunter.md) | **48** | 39,489 | A Claude Code skill bundle for bug hunting and external red-team work - ... |
-| [jingyaogong/minimind](projects/jingyaogong__minimind.md) | **47** | 77,437 | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
+| [HKUDS/CLI-Anything](projects/HKUDS__CLI-Anything.md) | **55** | 74,787 | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://cli... |
+| [elementalsouls/Claude-BugHunter](projects/elementalsouls__Claude-BugHunter.md) | **49** | 39,714 | A Claude Code skill bundle for bug hunting and external red-team work - ... |
+| [jingyaogong/minimind](projects/jingyaogong__minimind.md) | **48** | 77,525 | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
 | [anthropics/claude-plugins-official](projects/anthropics__claude-plugins-official.md) | **47** | 47,203 | Official, Anthropic-managed directory of high quality Claude Code Plugins. |
-_...and 190 more `Python` repositories in [`projects/`](projects/)._
+_...and 193 more `Python` repositories in [`projects/`](projects/)._
 
 ### TypeScript
 
 | Repository | Appearances | Latest Stars | Description |
 | :--- | :---: | :---: | :--- |
-| [cursor/plugins](projects/cursor__plugins.md) | **133** | 26,215 | Cursor plugin specification and official plugins |
-| [pingdotgg/t3code](projects/pingdotgg__t3code.md) | **125** | 104,937 | The best way to control Claude Code, Codex and more from any computer or... |
+| [cursor/plugins](projects/cursor__plugins.md) | **134** | 26,436 | Cursor plugin specification and official plugins |
+| [pingdotgg/t3code](projects/pingdotgg__t3code.md) | **126** | 105,815 | The best way to control Claude Code, Codex and more from any computer or... |
 | [heygen-com/hyperframes](projects/heygen-com__hyperframes.md) | **110** | 108,679 | Open-source AI video editor: edit your own footage, or create and remake... |
 | [thedotmack/claude-mem](projects/thedotmack__claude-mem.md) | **77** | 121,579 | Persistent Context Across Sessions for Every Agent – Captures everything... |
-| [stablyai/orca](projects/stablyai__orca.md) | **67** | 194,502 | Orca lets you run a fleet of bots with your own subscription (e.g. Claud... |
-| [google-labs-code/stitch-skills](projects/google-labs-code__stitch-skills.md) | **66** | 18,431 | A library of Agent Skills designed to work with the Stitch MCP server. E... |
+| [stablyai/orca](projects/stablyai__orca.md) | **69** | 196,716 | Orca lets you run a fleet of bots with your own subscription (e.g. Claud... |
+| [google-labs-code/stitch-skills](projects/google-labs-code__stitch-skills.md) | **67** | 18,499 | A library of Agent Skills designed to work with the Stitch MCP server. E... |
 | [THU-MAIC/OpenMAIC](projects/THU-MAIC__OpenMAIC.md) | **55** | 42,189 | Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent l... |
 | [paperclipai/paperclip](projects/paperclipai__paperclip.md) | **51** | 110,473 | The open-source app everyone uses to manage agents at work |
 | [tashfeenahmed/freellmapi](projects/tashfeenahmed__freellmapi.md) | **51** | 50,299 | 7.4 billion tokens per month. 34 free LLM providers. 635 free model endp... |
@@ -98,7 +98,7 @@ _...and 131 more `TypeScript` repositories in [`projects/`](projects/)._
 | [NVIDIA/OpenShell](projects/NVIDIA__OpenShell.md) | **35** | 20,587 | OpenShell is the safe, private runtime for autonomous AI agents. |
 | [1jehuang/jcode](projects/1jehuang__jcode.md) | **35** | 18,561 | The most RAM efficient harness |
 | [max-sixty/worktrunk](projects/max-sixty__worktrunk.md) | **33** | 12,401 | Worktrunk is a CLI for Git worktree management, designed for parallel AI... |
-| [magnitudedev/magnitude](projects/magnitudedev__magnitude.md) | **28** | 22,359 | Open source inference engine that spreads models across your GPU, RAM, a... |
+| [magnitudedev/magnitude](projects/magnitudedev__magnitude.md) | **29** | 22,945 | Open source inference engine that spreads models across your GPU, RAM, a... |
 | [trycua/cua](projects/trycua__cua.md) | **26** | 30,138 | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and... |
 | [block/buzz](projects/block__buzz.md) | **23** | 37,311 | A hive mind communication platform |
 _...and 51 more `Rust` repositories in [`projects/`](projects/)._
@@ -109,15 +109,15 @@ _...and 51 more `Rust` repositories in [`projects/`](projects/)._
 | :--- | :---: | :---: | :--- |
 | [cloudflare/security-audit-skill](projects/cloudflare__security-audit-skill.md) | **101** | 87,380 | A coding-agent skill for multi-phase security audits with independently ... |
 | [affaan-m/ECC](projects/affaan-m__ECC.md) | **87** | 306,616 | The agent harness performance optimization system. Skills, instincts, me... |
-| [mksglu/context-mode](projects/mksglu__context-mode.md) | **84** | 42,517 | Free, local plugin that keeps tool output out of your coding agent's con... |
+| [mksglu/context-mode](projects/mksglu__context-mode.md) | **86** | 42,910 | Free, local plugin that keeps tool output out of your coding agent's con... |
 | [tt-a1i/archify](projects/tt-a1i__archify.md) | **83** | 110,753 | Turn any idea, plan, or codebase into an interactive diagram or one-page... |
-| [DietrichGebert/ponytail](projects/DietrichGebert__ponytail.md) | **55** | 215,433 | Makes your AI agent think like the laziest senior dev in the room. The b... |
+| [DietrichGebert/ponytail](projects/DietrichGebert__ponytail.md) | **56** | 216,647 | Makes your AI agent think like the laziest senior dev in the room. The b... |
 | [addyosmani/agent-skills](projects/addyosmani__agent-skills.md) | **55** | 118,695 | Production-grade engineering skills for AI coding agents. |
 | [bilawalsidhu/gods-eye-view](projects/bilawalsidhu__gods-eye-view.md) | **47** | 55,413 | A spy satellite simulator in your browser, except the data is real. Live... |
 | [freestylefly/awesome-gpt-image-2](projects/freestylefly__awesome-gpt-image-2.md) | **47** | 33,396 | Prompt as Code \| GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skil... |
-| [openai/plugins](projects/openai__plugins.md) | **22** | 12,008 | OpenAI Plugins |
+| [openai/plugins](projects/openai__plugins.md) | **24** | 12,276 | OpenAI Plugins |
 | [Leonxlnx/taste-skill](projects/Leonxlnx__taste-skill.md) | **21** | 118,498 | Agent skills that give coding agents taste: art direction, reference ima... |
-_...and 40 more `JavaScript` repositories in [`projects/`](projects/)._
+_...and 41 more `JavaScript` repositories in [`projects/`](projects/)._
 
 ### Go
 
@@ -127,7 +127,7 @@ _...and 40 more `JavaScript` repositories in [`projects/`](projects/)._
 | [Tencent/WeKnora](projects/Tencent__WeKnora.md) | **52** | 34,519 | Open-source LLM knowledge platform: turn raw documents into a queryable ... |
 | [agent-substrate/substrate](projects/agent-substrate__substrate.md) | **22** | 5,671 | Agent Substrate: the core system |
 | [esengine/DeepSeek-Reasonix](projects/esengine__DeepSeek-Reasonix.md) | **14** | 34,462 | DeepSeek-native AI coding agent for your terminal. Engineered around pre... |
-| [BaaRai/ARTEX](projects/BaaRai__ARTEX.md) | **10** | 46,192 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agno... |
+| [BaaRai/ARTEX](projects/BaaRai__ARTEX.md) | **11** | 46,869 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agno... |
 | [yetone/magpie](projects/yetone__magpie.md) | **10** | 45,321 | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan,... |
 | [JuliusBrussee/caveman](projects/JuliusBrussee__caveman.md) | **8** | 120,093 | 🪨 why use many token when few token do trick. Viral skill + proxy for co... |
 | [cilium/cilium](projects/cilium__cilium.md) | **6** | 25,536 | eBPF-based Networking, Security, and Observability |
@@ -142,7 +142,7 @@ _...and 35 more `Go` repositories in [`projects/`](projects/)._
 | [boykopovar/AnyPS5](projects/boykopovar__AnyPS5.md) | **29** | 52,689 | Tool for automatic PS5 executables porting to Linux and Windows |
 | [fmtlib/fmt](projects/fmtlib__fmt.md) | **15** | 25,858 | A modern formatting library |
 | [openvinotoolkit/openvino](projects/openvinotoolkit__openvino.md) | **15** | 13,730 | OpenVINO™ is an open source toolkit for optimizing and deploying AI infe... |
-| [jesdga95/basalt](projects/jesdga95__basalt.md) | **14** | 8,320 | Local inference engine optimized for NVIDIA Blackwell |
+| [jesdga95/basalt](projects/jesdga95__basalt.md) | **15** | 8,640 | Local inference engine optimized for NVIDIA Blackwell |
 | [bitcoin/bitcoin](projects/bitcoin__bitcoin.md) | **10** | 92,407 | Bitcoin Core integration/staging tree |
 | [Niko1221/Strata](projects/Niko1221__Strata.md) | **9** | 64,040 | Big AI models on any consumer hardware: one-click install for Windows / ... |
 | [google-deepmind/mujoco](projects/google-deepmind__mujoco.md) | **9** | 18,201 | Multi-Joint dynamics with Contact. A general purpose physics simulator. |
@@ -156,7 +156,7 @@ _...and 14 more `C++` repositories in [`projects/`](projects/)._
 | Repository | Appearances | Latest Stars | Description |
 | :--- | :---: | :---: | :--- |
 | [multica-ai/andrej-karpathy-skills](projects/multica-ai__andrej-karpathy-skills.md) | **19** | 230,299 | A single CLAUDE.md file to improve Claude Code behavior, derived from An... |
-| [VoltAgent/awesome-design-md](projects/VoltAgent__awesome-design-md.md) | **16** | 142,496 | A collection of DESIGN.md files analysis by popular brand design systems... |
+| [VoltAgent/awesome-design-md](projects/VoltAgent__awesome-design-md.md) | **17** | 142,891 | A collection of DESIGN.md files analysis by popular brand design systems... |
 | [emilkowalski/skills](projects/emilkowalski__skills.md) | **11** | 27,246 | Skills for Designers and Engineers. |
 | [punkpeye/awesome-mcp-servers](projects/punkpeye__awesome-mcp-servers.md) | **8** | 98,075 | A collection of MCP servers. |
 | [VoltAgent/awesome-agent-skills](projects/VoltAgent__awesome-agent-skills.md) | **5** | 33,253 | A curated collection of 1000+ agent skills from official dev teams and t... |
@@ -174,7 +174,7 @@ _...and 10 more `Not Specified` repositories in [`projects/`](projects/)._
 | [JustVugg/colibri](projects/JustVugg__colibri.md) | **21** | 47,273 | A hierarchical inference engine for frontier MoE models: hot experts on ... |
 | [nginx/nginx](projects/nginx__nginx.md) | **14** | 34,344 | The official NGINX Open Source repository. |
 | [EpicGames/raddebugger](projects/EpicGames__raddebugger.md) | **8** | 8,536 | A native, user-mode, multi-process, graphical debugger. |
-| [antirez/ds4](projects/antirez__ds4.md) | **6** | 23,447 | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
+| [antirez/ds4](projects/antirez__ds4.md) | **7** | 24,860 | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
 | [php/php-src](projects/php__php-src.md) | **5** | 41,984 | The PHP Interpreter |
 | [armory3d/armorpaint](projects/armory3d__armorpaint.md) | **3** | 4,906 | Graphics Creation Tools |
 | [colbymchenry/codegraph](projects/colbymchenry__codegraph.md) | **2** | 72,962 | Pre-indexed code knowledge graph, auto syncs on code changes, for Claude... |
@@ -187,8 +187,8 @@ _...and 7 more `C` repositories in [`projects/`](projects/)._
 
 | Repository | Appearances | Latest Stars | Description |
 | :--- | :---: | :---: | :--- |
-| [mattpocock/skills](projects/mattpocock__skills.md) | **82** | 352,063 | Skills for Real Engineers. Straight from my .agents directory. |
-| [obra/superpowers](projects/obra__superpowers.md) | **80** | 340,446 | An agentic skills framework & software development methodology that works. |
+| [mattpocock/skills](projects/mattpocock__skills.md) | **83** | 353,062 | Skills for Real Engineers. Straight from my .agents directory. |
+| [obra/superpowers](projects/obra__superpowers.md) | **81** | 340,902 | An agentic skills framework & software development methodology that works. |
 | [omacom/omarchy](projects/omacom__omarchy.md) | **33** | 43,026 | Beautiful, Modern & Opinionated Linux |
 | [basecamp/omarchy](projects/basecamp__omarchy.md) | **30** | 33,662 | Beautiful, Modern & Opinionated Linux |
 | [obsidianmd/obsidian-skills](projects/obsidianmd__obsidian-skills.md) | **16** | 58,717 | Teach your agent to use Obsidian and open formats including Markdown, Ba... |
@@ -198,6 +198,22 @@ _...and 7 more `C` repositories in [`projects/`](projects/)._
 | [kunchenguid/firstmate](projects/kunchenguid__firstmate.md) | **7** | 6,730 | Talk to one agent. Ship with a crew. |
 | [nvm-sh/nvm](projects/nvm-sh__nvm.md) | **6** | 96,164 | Node Version Manager - POSIX-compliant bash script to manage multiple ac... |
 _...and 4 more `Shell` repositories in [`projects/`](projects/)._
+
+### Swift
+
+| Repository | Appearances | Latest Stars | Description |
+| :--- | :---: | :---: | :--- |
+| [Lakr233/vphone-cli](projects/Lakr233__vphone-cli.md) | **25** | 14,481 |  |
+| [vorssaint/vorssaint-utils](projects/vorssaint__vorssaint-utils.md) | **19** | 31,905 | Free and open-source macOS menu bar toolkit. |
+| [permissionlesstech/bitchat](projects/permissionlesstech__bitchat.md) | **18** | 35,797 | bluetooth mesh chat, IRC vibes |
+| [abue-ammar/tinycast](projects/abue-ammar__tinycast.md) | **7** | 7,552 | Tinycast — a tiny, fully native macOS launcher, hotkeys, and clipboard h... |
+| [xtool-org/xtool](projects/xtool-org__xtool.md) | **3** | 17,179 | Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM... |
+| [altic-dev/FluidVoice](projects/altic-dev__FluidVoice.md) | **2** | 10,304 | Fastest and only macOS Dictation app with on-device STT and custom train... |
+| [jaywcjlove/awesome-mac](projects/jaywcjlove__awesome-mac.md) | **1** | 110,444 |  This project is dedicated to collecting high-quality macOS software an... |
+| [manaflow-ai/cmux](projects/manaflow-ai__cmux.md) | **1** | 27,858 | Open source Ghostty-based macOS terminal with vertical tabs and notifica... |
+| [seemoo-lab/openhaystack](projects/seemoo-lab__openhaystack.md) | **1** | 14,957 | Build your own 'AirTags' 🏷 today! Framework for tracking personal Blueto... |
+| [peetzweg/opendisplay](projects/peetzweg__opendisplay.md) | **1** | 3,559 | Free, open-source Sidecar/Duet alternative — use your iPhone or iPad as ... |
+_...and 1 more `Swift` repositories in [`projects/`](projects/)._
 
 ### Java
 
@@ -214,31 +230,16 @@ _...and 4 more `Shell` repositories in [`projects/`](projects/)._
 | [jenkinsci/jenkins](projects/jenkinsci__jenkins.md) | **1** | 26,277 | Jenkins automation server |
 | [unitycatalog/unitycatalog](projects/unitycatalog__unitycatalog.md) | **1** | 4,021 | Open, Multi-modal Catalog for Data & AI |
 
-### Swift
-
-| Repository | Appearances | Latest Stars | Description |
-| :--- | :---: | :---: | :--- |
-| [Lakr233/vphone-cli](projects/Lakr233__vphone-cli.md) | **25** | 14,481 |  |
-| [vorssaint/vorssaint-utils](projects/vorssaint__vorssaint-utils.md) | **19** | 31,905 | Free and open-source macOS menu bar toolkit. |
-| [permissionlesstech/bitchat](projects/permissionlesstech__bitchat.md) | **18** | 35,797 | bluetooth mesh chat, IRC vibes |
-| [abue-ammar/tinycast](projects/abue-ammar__tinycast.md) | **7** | 7,552 | Tinycast — a tiny, fully native macOS launcher, hotkeys, and clipboard h... |
-| [xtool-org/xtool](projects/xtool-org__xtool.md) | **3** | 17,179 | Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM... |
-| [altic-dev/FluidVoice](projects/altic-dev__FluidVoice.md) | **2** | 10,304 | Fastest and only macOS Dictation app with on-device STT and custom train... |
-| [jaywcjlove/awesome-mac](projects/jaywcjlove__awesome-mac.md) | **1** | 110,444 |  This project is dedicated to collecting high-quality macOS software an... |
-| [manaflow-ai/cmux](projects/manaflow-ai__cmux.md) | **1** | 27,858 | Open source Ghostty-based macOS terminal with vertical tabs and notifica... |
-| [peetzweg/opendisplay](projects/peetzweg__opendisplay.md) | **1** | 3,559 | Free, open-source Sidecar/Duet alternative — use your iPhone or iPad as ... |
-| [Homebrew/BrewUI](projects/Homebrew__BrewUI.md) | **1** | 1,339 | 📺 Homebrew's official macOS GUI |
-
 ### HTML
 
 | Repository | Appearances | Latest Stars | Description |
 | :--- | :---: | :---: | :--- |
 | [cathrynlavery/diagram-design](projects/cathrynlavery__diagram-design.md) | **75** | 80,902 | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor,... |
-| [shanraisshan/claude-code-best-practice](projects/shanraisshan__claude-code-best-practice.md) | **5** | 73,590 | from vibe coding to agentic engineering - practice makes claude perfect |
+| [shanraisshan/claude-code-best-practice](projects/shanraisshan__claude-code-best-practice.md) | **6** | 74,099 | from vibe coding to agentic engineering - practice makes claude perfect |
 | [hasaneyldrm/exercises-dataset](projects/hasaneyldrm__exercises-dataset.md) | **3** | 18,365 | 1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, mus... |
+| [MengTo/Skills](projects/MengTo__Skills.md) | **3** | 11,267 | Agent skills for designers and builders using Codex, Claude, Cursor, and... |
 | [averygan/reclip](projects/averygan__reclip.md) | **3** | 10,115 | Download videos from almost any website. Lightweight, self-hosted media ... |
 | [ripienaar/free-for-dev](projects/ripienaar__free-for-dev.md) | **2** | 134,383 | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest... |
-| [MengTo/Skills](projects/MengTo__Skills.md) | **2** | 10,889 | Agent skills for designers and builders using Codex, Claude, Cursor, and... |
 | [f/prompts.chat](projects/f__prompts.chat.md) | **1** | 168,971 | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts fro... |
 | [alchaincyf/huashu-design](projects/alchaincyf__huashu-design.md) | **1** | 26,785 | Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑 PPTX / 动画 /... |
 
@@ -248,21 +249,21 @@ _...and 4 more `Shell` repositories in [`projects/`](projects/)._
 
 | Repository | Language | First Seen | Latest Stars | Description |
 | :--- | :--- | :---: | :---: | :--- |
-| [Leonxlnx/cinetic](projects/Leonxlnx__cinetic.md) | `TypeScript` | 2026-12-19 | 4,034 | Cinematic launch films and motion design from code, directed by your coding a... |
-| [fastrepl/anarlog](projects/fastrepl__anarlog.md) | `Rust` | 2026-12-19 | 10,572 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQL... |
-| [Ray-lea/Argus](projects/Ray-lea__Argus.md) | `Rust` | 2026-12-19 | 26,134 | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPU... |
+| [0x4m4/hexstrike-ai](projects/0x4m4__hexstrike-ai.md) | `Python` | 2026-12-20 | 15,749 | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude... |
+| [sickn33/agentic-awesome-skills](projects/sickn33__agentic-awesome-skills.md) | `Python` | 2026-12-20 | 52,158 | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI... |
+| [HiveForensics-AI/knolo-core](projects/HiveForensics-AI__knolo-core.md) | `JavaScript` | 2026-12-20 | 460 | The open framework AI agents use to share knowledge with one another. Pack kn... |
+| [seemoo-lab/openhaystack](projects/seemoo-lab__openhaystack.md) | `Swift` | 2026-12-20 | 14,957 | Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth d... |
+| [google/GNM](projects/google__GNM.md) | `Python` | 2026-12-20 | 2,950 | An open ecosystem of parametric human models and perception stacks, starting ... |
+| [Leonxlnx/cinetic](projects/Leonxlnx__cinetic.md) | `TypeScript` | 2026-12-19 | 5,315 | Cinematic launch films and motion design from code, directed by your coding a... |
+| [NVIDIA/physicsnemo](projects/NVIDIA__physicsnemo.md) | `Python` | 2026-12-19 | 4,127 | PhysicsNeMo is an open-source framework for researching, implementing, traini... |
+| [Ray-lea/Argus](projects/Ray-lea__Argus.md) | `Rust` | 2026-12-19 | 27,654 | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPU... |
+| [fastrepl/anarlog](projects/fastrepl__anarlog.md) | `Rust` | 2026-12-19 | 11,093 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQL... |
 | [unitycatalog/unitycatalog](projects/unitycatalog__unitycatalog.md) | `Java` | 2026-12-19 | 4,021 | Open, Multi-modal Catalog for Data & AI |
-| [NVIDIA/physicsnemo](projects/NVIDIA__physicsnemo.md) | `Python` | 2026-12-19 | 3,827 | PhysicsNeMo is an open-source framework for researching, implementing, traini... |
-| [google-gemini/gemini-skills](projects/google-gemini__gemini-skills.md) | `Python` | 2026-12-18 | 6,583 | Skills for the Gemini API, SDK and model/agent interactions |
-| [commaai/openpilot](projects/commaai__openpilot.md) | `Python` | 2026-12-18 | 65,842 | openpilot is an operating system for robotics. Currently, it upgrades the dri... |
-| [shanraisshan/claude-code-best-practice](projects/shanraisshan__claude-code-best-practice.md) | `HTML` | 2026-12-17 | 73,590 | from vibe coding to agentic engineering - practice makes claude perfect |
+| [google-gemini/gemini-skills](projects/google-gemini__gemini-skills.md) | `Python` | 2026-12-18 | 7,095 | Skills for the Gemini API, SDK and model/agent interactions |
+| [commaai/openpilot](projects/commaai__openpilot.md) | `Python` | 2026-12-18 | 66,201 | openpilot is an operating system for robotics. Currently, it upgrades the dri... |
+| [shanraisshan/claude-code-best-practice](projects/shanraisshan__claude-code-best-practice.md) | `HTML` | 2026-12-17 | 74,099 | from vibe coding to agentic engineering - practice makes claude perfect |
+| [MengTo/Skills](projects/MengTo__Skills.md) | `HTML` | 2026-12-17 | 11,267 | Agent skills for designers and builders using Codex, Claude, Cursor, and othe... |
 | [aquasecurity/trivy](projects/aquasecurity__trivy.md) | `Go` | 2026-12-17 | 41,103 | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kuberne... |
-| [MengTo/Skills](projects/MengTo__Skills.md) | `HTML` | 2026-12-17 | 10,889 | Agent skills for designers and builders using Codex, Claude, Cursor, and othe... |
-| [Zaneris/passenger](projects/Zaneris__passenger.md) | `C#` | 2026-12-17 | 2,157 | A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step bac... |
-| [vllm-project/vllm-ascend](projects/vllm-project__vllm-ascend.md) | `Python` | 2026-12-17 | 3,512 | Community maintained hardware plugin for vLLM on Huawei Ascend |
-| [gofiber/fiber](projects/gofiber__fiber.md) | `Go` | 2026-12-17 | 40,978 | ⚡️ Express inspired web framework written in Go |
-| [danieldaeschle/rusty-teams](projects/danieldaeschle__rusty-teams.md) | `Rust` | 2026-12-16 | 3,070 | A fast, native Microsoft Teams chat client. |
-| [horizon-rust/horizon](projects/horizon-rust__horizon.md) | `Rust` | 2026-12-16 | 14,858 | Minecraft 26.3 rewritten in Rust. |
 
 ---
 
