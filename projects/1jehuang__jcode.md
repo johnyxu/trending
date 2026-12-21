@@ -1,20 +1,21 @@
 # [1jehuang/jcode](https://github.com/1jehuang/jcode)
 
-> The most RAM efficient harness
+> High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
 
 ## 📊 Project Metadata
 
 - **Repository:** [1jehuang/jcode](https://github.com/1jehuang/jcode)
 - **Primary Language:** `Rust`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-08-26
-- **Total Appearances:** 35 (Daily: 2, Weekly: 8, Monthly: 25)
-- **Latest Stars:** 18,561 | **Latest Forks:** 2,093
+- **Last Seen on Trending:** 2026-12-21
+- **Total Appearances:** 36 (Daily: 3, Weekly: 8, Monthly: 25)
+- **Latest Stars:** 23,066 | **Latest Forks:** 2,728
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | today | #5 | 180 stars today | 23,066 | 2,728 |
 | 2026-08-26 | month | #18 | 7,469 stars this month | 18,561 | 2,093 |
 | 2026-08-25 | month | #15 | 7,570 stars this month | 18,451 | 2,077 |
 | 2026-08-24 | month | #15 | 7,782 stars this month | 18,350 | 2,067 |

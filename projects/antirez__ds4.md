@@ -7,14 +7,15 @@
 - **Repository:** [antirez/ds4](https://github.com/antirez/ds4)
 - **Primary Language:** `C`
 - **First Seen on Trending:** 2026-08-03
-- **Last Seen on Trending:** 2026-12-20
-- **Total Appearances:** 7 (Daily: 4, Weekly: 3, Monthly: 0)
-- **Latest Stars:** 24,860 | **Latest Forks:** 2,446
+- **Last Seen on Trending:** 2026-12-21
+- **Total Appearances:** 8 (Daily: 5, Weekly: 3, Monthly: 0)
+- **Latest Stars:** 25,049 | **Latest Forks:** 2,459
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | today | #6 | 202 stars today | 25,049 | 2,459 |
 | 2026-12-20 | today | #9 | 77 stars today | 24,860 | 2,446 |
 | 2026-10-05 | today | #16 | 211 stars today | 23,447 | 2,254 |
 | 2026-08-09 | week | #12 | 1,341 stars this week | 20,970 | 1,880 |

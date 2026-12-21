@@ -7,14 +7,15 @@
 - **Repository:** [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-12-20
-- **Total Appearances:** 18 (Daily: 10, Weekly: 8, Monthly: 0)
-- **Latest Stars:** 50,304 | **Latest Forks:** 8,259
+- **Last Seen on Trending:** 2026-12-21
+- **Total Appearances:** 19 (Daily: 10, Weekly: 9, Monthly: 0)
+- **Latest Stars:** 50,394 | **Latest Forks:** 8,271
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | week | #13 | 1,507 stars this week | 50,394 | 8,271 |
 | 2026-12-20 | week | #10 | 1,443 stars this week | 50,304 | 8,259 |
 | 2026-12-19 | week | #14 | 1,406 stars this week | 50,148 | 8,240 |
 | 2026-12-16 | today | #8 | 321 stars today | 49,350 | 8,268 |
