@@ -7,14 +7,15 @@
 - **Repository:** [mattpocock/skills](https://github.com/mattpocock/skills)
 - **Primary Language:** `Shell`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-12-21
-- **Total Appearances:** 84 (Daily: 39, Weekly: 26, Monthly: 19)
-- **Latest Stars:** 353,857 | **Latest Forks:** 29,988
+- **Last Seen on Trending:** 2026-12-22
+- **Total Appearances:** 85 (Daily: 39, Weekly: 27, Monthly: 19)
+- **Latest Stars:** 354,755 | **Latest Forks:** 30,037
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-22 | week | #9 | 7,815 stars this week | 354,755 | 30,037 |
 | 2026-12-21 | week | #14 | 7,773 stars this week | 353,857 | 29,988 |
 | 2026-12-20 | today | #5 | 1,170 stars today | 353,062 | 29,930 |
 | 2026-12-19 | today | #1 | 1,243 stars today | 352,063 | 29,848 |

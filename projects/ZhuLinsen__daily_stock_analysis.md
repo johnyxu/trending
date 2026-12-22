@@ -7,14 +7,15 @@
 - **Repository:** [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-08-10
-- **Last Seen on Trending:** 2026-12-09
-- **Total Appearances:** 16 (Daily: 5, Weekly: 6, Monthly: 5)
-- **Latest Stars:** 76,950 | **Latest Forks:** 59,798
+- **Last Seen on Trending:** 2026-12-22
+- **Total Appearances:** 17 (Daily: 6, Weekly: 6, Monthly: 5)
+- **Latest Stars:** 78,233 | **Latest Forks:** 60,274
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-22 | today | #15 | 137 stars today | 78,233 | 60,274 |
 | 2026-12-09 | month | #12 | 9,209 stars this month | 76,950 | 59,798 |
 | 2026-12-08 | month | #14 | 9,253 stars this month | 76,725 | 59,726 |
 | 2026-12-07 | month | #12 | 9,048 stars this month | 76,451 | 59,642 |

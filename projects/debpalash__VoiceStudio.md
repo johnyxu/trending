@@ -7,14 +7,15 @@
 - **Repository:** [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-09-03
-- **Last Seen on Trending:** 2026-12-21
-- **Total Appearances:** 99 (Daily: 19, Weekly: 18, Monthly: 62)
-- **Latest Stars:** 131,524 | **Latest Forks:** 14,815
+- **Last Seen on Trending:** 2026-12-22
+- **Total Appearances:** 100 (Daily: 20, Weekly: 18, Monthly: 62)
+- **Latest Stars:** 133,327 | **Latest Forks:** 14,985
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-22 | today | #5 | 1,640 stars today | 133,327 | 14,985 |
 | 2026-12-21 | today | #14 | 659 stars today | 131,524 | 14,815 |
 | 2026-11-15 | month | #13 | 46,324 stars this month | 110,724 | 12,262 |
 | 2026-11-14 | month | #11 | 48,848 stars this month | 110,006 | 12,196 |

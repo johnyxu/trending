@@ -7,14 +7,15 @@
 - **Repository:** [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-11-16
-- **Last Seen on Trending:** 2026-12-21
-- **Total Appearances:** 50 (Daily: 17, Weekly: 4, Monthly: 29)
-- **Latest Stars:** 39,948 | **Latest Forks:** 3,669
+- **Last Seen on Trending:** 2026-12-22
+- **Total Appearances:** 51 (Daily: 17, Weekly: 4, Monthly: 30)
+- **Latest Stars:** 40,201 | **Latest Forks:** 3,501
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-22 | month | #3 | 25,257 stars this month | 40,201 | 3,501 |
 | 2026-12-21 | month | #2 | 26,947 stars this month | 39,948 | 3,669 |
 | 2026-12-20 | month | #2 | 28,307 stars this month | 39,714 | 3,659 |
 | 2026-12-19 | month | #2 | 29,282 stars this month | 39,489 | 3,642 |
