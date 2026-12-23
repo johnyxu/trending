@@ -7,14 +7,16 @@
 - **Repository:** [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-12-22
-- **Total Appearances:** 10 (Daily: 2, Weekly: 0, Monthly: 8)
-- **Latest Stars:** 41,805 | **Latest Forks:** 6,706
+- **Last Seen on Trending:** 2026-12-23
+- **Total Appearances:** 12 (Daily: 3, Weekly: 1, Monthly: 8)
+- **Latest Stars:** 42,471 | **Latest Forks:** 6,756
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-23 | week | #16 | 2,103 stars this week | 42,471 | 6,756 |
+| 2026-12-23 | today | #7 | 838 stars today | 42,471 | 6,756 |
 | 2026-12-22 | today | #7 | 311 stars today | 41,805 | 6,706 |
 | 2026-12-20 | today | #14 | 78 stars today | 40,707 | 6,572 |
 | 2026-08-08 | month | #22 | 12,134 stars this month | 30,239 | 4,869 |

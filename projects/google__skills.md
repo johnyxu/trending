@@ -7,14 +7,15 @@
 - **Repository:** [google/skills](https://github.com/google/skills)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-08-08
-- **Last Seen on Trending:** 2026-11-13
-- **Total Appearances:** 21 (Daily: 7, Weekly: 10, Monthly: 4)
-- **Latest Stars:** 24,079 | **Latest Forks:** 2,005
+- **Last Seen on Trending:** 2026-12-23
+- **Total Appearances:** 22 (Daily: 8, Weekly: 10, Monthly: 4)
+- **Latest Stars:** 26,761 | **Latest Forks:** 2,232
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-23 | today | #5 | 117 stars today | 26,761 | 2,232 |
 | 2026-11-13 | week | #10 | 1,933 stars this week | 24,079 | 2,005 |
 | 2026-11-12 | week | #11 | 2,013 stars this week | 23,952 | 1,998 |
 | 2026-11-08 | today | #3 | 443 stars today | 23,413 | 1,956 |

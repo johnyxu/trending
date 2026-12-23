@@ -7,12 +7,13 @@
 - **Repository:** [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-12-20
-- **Last Seen on Trending:** 2026-12-20
-- **Total Appearances:** 1 (Daily: 1, Weekly: 0, Monthly: 0)
-- **Latest Stars:** 15,749 | **Latest Forks:** 3,266
+- **Last Seen on Trending:** 2026-12-23
+- **Total Appearances:** 2 (Daily: 1, Weekly: 1, Monthly: 0)
+- **Latest Stars:** 16,445 | **Latest Forks:** 3,362
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-23 | week | #15 | 1,867 stars this week | 16,445 | 3,362 |
 | 2026-12-20 | today | #10 | 299 stars today | 15,749 | 3,266 |

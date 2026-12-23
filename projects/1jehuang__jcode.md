@@ -7,14 +7,15 @@
 - **Repository:** [1jehuang/jcode](https://github.com/1jehuang/jcode)
 - **Primary Language:** `Rust`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-12-22
-- **Total Appearances:** 37 (Daily: 4, Weekly: 8, Monthly: 25)
-- **Latest Stars:** 23,473 | **Latest Forks:** 2,762
+- **Last Seen on Trending:** 2026-12-23
+- **Total Appearances:** 38 (Daily: 5, Weekly: 8, Monthly: 25)
+- **Latest Stars:** 23,761 | **Latest Forks:** 2,780
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-23 | today | #13 | 338 stars today | 23,761 | 2,780 |
 | 2026-12-22 | today | #11 | 442 stars today | 23,473 | 2,762 |
 | 2026-12-21 | today | #5 | 180 stars today | 23,066 | 2,728 |
 | 2026-08-26 | month | #18 | 7,469 stars this month | 18,561 | 2,093 |

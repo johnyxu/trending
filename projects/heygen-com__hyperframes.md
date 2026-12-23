@@ -1,20 +1,21 @@
 # [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 
-> Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+> Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
 
 ## 📊 Project Metadata
 
 - **Repository:** [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-09-08
-- **Last Seen on Trending:** 2026-12-17
-- **Total Appearances:** 110 (Daily: 7, Weekly: 38, Monthly: 65)
-- **Latest Stars:** 108,679 | **Latest Forks:** 10,137
+- **Last Seen on Trending:** 2026-12-23
+- **Total Appearances:** 111 (Daily: 7, Weekly: 38, Monthly: 66)
+- **Latest Stars:** 112,235 | **Latest Forks:** 10,545
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-23 | month | #17 | 24,312 stars this month | 112,235 | 10,545 |
 | 2026-12-17 | today | #3 | 2,118 stars today | 108,679 | 10,137 |
 | 2026-12-16 | today | #2 | 3,188 stars today | 106,135 | 10,045 |
 | 2026-12-04 | month | #17 | 17,451 stars this month | 95,308 | 8,994 |
