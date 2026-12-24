@@ -7,14 +7,15 @@
 - **Repository:** [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
 - **Primary Language:** `Rust`
 - **First Seen on Trending:** 2026-12-19
-- **Last Seen on Trending:** 2026-12-23
-- **Total Appearances:** 5 (Daily: 0, Weekly: 5, Monthly: 0)
-- **Latest Stars:** 33,007 | **Latest Forks:** 1,093
+- **Last Seen on Trending:** 2026-12-24
+- **Total Appearances:** 6 (Daily: 0, Weekly: 6, Monthly: 0)
+- **Latest Stars:** 34,758 | **Latest Forks:** 1,132
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-24 | week | #8 | 11,651 stars this week | 34,758 | 1,132 |
 | 2026-12-23 | week | #7 | 11,708 stars this week | 33,007 | 1,093 |
 | 2026-12-22 | week | #6 | 11,237 stars this week | 31,303 | 1,042 |
 | 2026-12-21 | week | #5 | 11,319 stars this week | 29,188 | 970 |

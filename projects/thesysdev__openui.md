@@ -7,14 +7,15 @@
 - **Repository:** [thesysdev/openui](https://github.com/thesysdev/openui)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-12-05
-- **Last Seen on Trending:** 2026-12-14
-- **Total Appearances:** 13 (Daily: 5, Weekly: 8, Monthly: 0)
-- **Latest Stars:** 23,539 | **Latest Forks:** 1,648
+- **Last Seen on Trending:** 2026-12-24
+- **Total Appearances:** 14 (Daily: 5, Weekly: 8, Monthly: 1)
+- **Latest Stars:** 25,033 | **Latest Forks:** 1,648
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-24 | month | #18 | 9,639 stars this month | 25,033 | 1,648 |
 | 2026-12-14 | week | #7 | 4,643 stars this week | 23,539 | 1,648 |
 | 2026-12-13 | week | #5 | 5,302 stars this week | 23,248 | 1,637 |
 | 2026-12-12 | week | #5 | 5,928 stars this week | 22,933 | 1,775 |
