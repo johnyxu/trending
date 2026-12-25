@@ -7,14 +7,15 @@
 - **Repository:** [earendil-works/pi](https://github.com/earendil-works/pi)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-12-24
-- **Total Appearances:** 31 (Daily: 5, Weekly: 3, Monthly: 23)
-- **Latest Stars:** 129,008 | **Latest Forks:** 16,766
+- **Last Seen on Trending:** 2026-12-25
+- **Total Appearances:** 32 (Daily: 6, Weekly: 3, Monthly: 23)
+- **Latest Stars:** 129,427 | **Latest Forks:** 16,817
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-25 | today | #5 | 422 stars today | 129,427 | 16,817 |
 | 2026-12-24 | today | #19 | 526 stars today | 129,008 | 16,766 |
 | 2026-12-23 | today | #17 | 321 stars today | 128,575 | 16,716 |
 | 2026-10-04 | today | #14 | 408 stars today | 112,156 | 14,229 |

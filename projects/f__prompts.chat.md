@@ -5,14 +5,15 @@
 ## 📊 Project Metadata
 
 - **Repository:** [f/prompts.chat](https://github.com/f/prompts.chat)
-- **Primary Language:** `HTML`
+- **Primary Language:** `MDX`
 - **First Seen on Trending:** 2026-09-04
-- **Last Seen on Trending:** 2026-09-04
-- **Total Appearances:** 1 (Daily: 1, Weekly: 0, Monthly: 0)
-- **Latest Stars:** 168,971 | **Latest Forks:** 21,761
+- **Last Seen on Trending:** 2026-12-25
+- **Total Appearances:** 2 (Daily: 2, Weekly: 0, Monthly: 0)
+- **Latest Stars:** 181,168 | **Latest Forks:** 22,934
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-25 | today | #8 | 127 stars today | 181,168 | 22,934 |
 | 2026-09-04 | today | #18 | 201 stars today | 168,971 | 21,761 |
