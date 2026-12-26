@@ -7,14 +7,15 @@
 - **Repository:** [immich-app/immich](https://github.com/immich-app/immich)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-08-18
-- **Last Seen on Trending:** 2026-12-25
-- **Total Appearances:** 5 (Daily: 4, Weekly: 1, Monthly: 0)
-- **Latest Stars:** 123,910 | **Latest Forks:** 8,071
+- **Last Seen on Trending:** 2026-12-26
+- **Total Appearances:** 6 (Daily: 4, Weekly: 2, Monthly: 0)
+- **Latest Stars:** 124,123 | **Latest Forks:** 8,092
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-26 | week | #10 | 2,295 stars this week | 124,123 | 8,092 |
 | 2026-12-25 | week | #14 | 2,210 stars this week | 123,910 | 8,071 |
 | 2026-12-21 | today | #11 | 682 stars today | 122,979 | 7,980 |
 | 2026-12-20 | today | #12 | 165 stars today | 122,320 | 7,955 |
