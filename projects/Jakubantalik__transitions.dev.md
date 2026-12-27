@@ -7,13 +7,14 @@
 - **Repository:** [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)
 - **Primary Language:** `HTML`
 - **First Seen on Trending:** 2026-12-23
-- **Last Seen on Trending:** 2026-12-26
-- **Total Appearances:** 2 (Daily: 1, Weekly: 1, Monthly: 0)
-- **Latest Stars:** 8,059 | **Latest Forks:** 374
+- **Last Seen on Trending:** 2026-12-27
+- **Total Appearances:** 3 (Daily: 1, Weekly: 2, Monthly: 0)
+- **Latest Stars:** 8,185 | **Latest Forks:** 382
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-27 | week | #15 | 1,165 stars this week | 8,185 | 382 |
 | 2026-12-26 | week | #15 | 1,047 stars this week | 8,059 | 374 |
 | 2026-12-23 | today | #18 | 127 stars today | 7,493 | 357 |

@@ -7,13 +7,14 @@
 - **Repository:** [mlflow/mlflow](https://github.com/mlflow/mlflow)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-12-24
-- **Last Seen on Trending:** 2026-12-26
-- **Total Appearances:** 2 (Daily: 2, Weekly: 0, Monthly: 0)
-- **Latest Stars:** 30,327 | **Latest Forks:** 6,845
+- **Last Seen on Trending:** 2026-12-27
+- **Total Appearances:** 3 (Daily: 2, Weekly: 1, Monthly: 0)
+- **Latest Stars:** 30,531 | **Latest Forks:** 6,863
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-27 | week | #14 | 1,207 stars this week | 30,531 | 6,863 |
 | 2026-12-26 | today | #5 | 69 stars today | 30,327 | 6,845 |
 | 2026-12-24 | today | #1 | 14 stars today | 29,544 | 6,802 |
