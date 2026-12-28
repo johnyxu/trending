@@ -7,14 +7,15 @@
 - **Repository:** [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
 - **Primary Language:** `C++`
 - **First Seen on Trending:** 2026-12-22
-- **Last Seen on Trending:** 2026-12-27
-- **Total Appearances:** 8 (Daily: 2, Weekly: 6, Monthly: 0)
-- **Latest Stars:** 12,888 | **Latest Forks:** 1,349
+- **Last Seen on Trending:** 2026-12-28
+- **Total Appearances:** 9 (Daily: 2, Weekly: 7, Monthly: 0)
+- **Latest Stars:** 12,969 | **Latest Forks:** 1,357
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-28 | week | #5 | 2,004 stars this week | 12,969 | 1,357 |
 | 2026-12-27 | week | #4 | 2,021 stars this week | 12,888 | 1,349 |
 | 2026-12-26 | week | #2 | 2,137 stars this week | 12,813 | 1,344 |
 | 2026-12-25 | week | #2 | 2,094 stars this week | 12,707 | 1,332 |

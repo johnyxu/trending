@@ -7,14 +7,15 @@
 - **Repository:** [agegr/pi-web](https://github.com/agegr/pi-web)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-08-09
-- **Last Seen on Trending:** 2026-12-27
-- **Total Appearances:** 11 (Daily: 1, Weekly: 0, Monthly: 10)
-- **Latest Stars:** 9,309 | **Latest Forks:** 1,418
+- **Last Seen on Trending:** 2026-12-28
+- **Total Appearances:** 12 (Daily: 2, Weekly: 0, Monthly: 10)
+- **Latest Stars:** 9,551 | **Latest Forks:** 1,449
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-28 | today | #11 | 200 stars today | 9,551 | 1,449 |
 | 2026-12-27 | today | #15 | 157 stars today | 9,309 | 1,418 |
 | 2026-08-18 | month | #16 | 3,175 stars this month | 4,601 | 634 |
 | 2026-08-17 | month | #15 | 3,112 stars this month | 4,417 | 618 |
