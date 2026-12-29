@@ -7,12 +7,13 @@
 - **Repository:** [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
 - **Primary Language:** `C`
 - **First Seen on Trending:** 2026-12-26
-- **Last Seen on Trending:** 2026-12-26
-- **Total Appearances:** 1 (Daily: 1, Weekly: 0, Monthly: 0)
-- **Latest Stars:** 3,789 | **Latest Forks:** 345
+- **Last Seen on Trending:** 2026-12-29
+- **Total Appearances:** 2 (Daily: 1, Weekly: 1, Monthly: 0)
+- **Latest Stars:** 4,412 | **Latest Forks:** 396
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-29 | week | #16 | 1,556 stars this week | 4,412 | 396 |
 | 2026-12-26 | today | #8 | 281 stars today | 3,789 | 345 |

@@ -1,20 +1,22 @@
 # [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
 
-> 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
+> 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
 
 ## 📊 Project Metadata
 
 - **Repository:** [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-11-05
-- **Last Seen on Trending:** 2026-12-28
-- **Total Appearances:** 7 (Daily: 5, Weekly: 2, Monthly: 0)
-- **Latest Stars:** 21,157 | **Latest Forks:** 2,841
+- **Last Seen on Trending:** 2026-12-29
+- **Total Appearances:** 9 (Daily: 6, Weekly: 3, Monthly: 0)
+- **Latest Stars:** 22,877 | **Latest Forks:** 2,984
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-29 | week | #1 | 6,163 stars this week | 22,877 | 2,984 |
+| 2026-12-29 | today | #2 | 1,853 stars today | 22,877 | 2,984 |
 | 2026-12-28 | week | #4 | 4,365 stars this week | 21,157 | 2,841 |
 | 2026-12-28 | today | #1 | 1,579 stars today | 21,157 | 2,841 |
 | 2026-12-27 | week | #9 | 2,691 stars this week | 19,636 | 2,709 |

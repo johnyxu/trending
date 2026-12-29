@@ -7,14 +7,15 @@
 - **Repository:** [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-12-18
-- **Last Seen on Trending:** 2026-12-28
-- **Total Appearances:** 15 (Daily: 3, Weekly: 7, Monthly: 5)
-- **Latest Stars:** 8,423 | **Latest Forks:** 827
+- **Last Seen on Trending:** 2026-12-29
+- **Total Appearances:** 16 (Daily: 3, Weekly: 7, Monthly: 6)
+- **Latest Stars:** 8,578 | **Latest Forks:** 834
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-29 | month | #9 | 3,743 stars this month | 8,578 | 834 |
 | 2026-12-28 | month | #8 | 3,641 stars this month | 8,423 | 827 |
 | 2026-12-27 | month | #8 | 3,548 stars this month | 8,317 | 818 |
 | 2026-12-26 | month | #9 | 3,447 stars this month | 8,216 | 809 |

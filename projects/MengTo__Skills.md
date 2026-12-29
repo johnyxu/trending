@@ -7,14 +7,15 @@
 - **Repository:** [MengTo/Skills](https://github.com/MengTo/Skills)
 - **Primary Language:** `HTML`
 - **First Seen on Trending:** 2026-12-17
-- **Last Seen on Trending:** 2026-12-28
-- **Total Appearances:** 13 (Daily: 2, Weekly: 0, Monthly: 11)
-- **Latest Stars:** 14,378 | **Latest Forks:** 1,478
+- **Last Seen on Trending:** 2026-12-29
+- **Total Appearances:** 14 (Daily: 2, Weekly: 0, Monthly: 12)
+- **Latest Stars:** 14,526 | **Latest Forks:** 1,485
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-29 | month | #12 | 5,983 stars this month | 14,526 | 1,485 |
 | 2026-12-28 | month | #10 | 5,889 stars this month | 14,378 | 1,478 |
 | 2026-12-27 | month | #10 | 5,835 stars this month | 14,196 | 1,471 |
 | 2026-12-26 | month | #7 | 5,758 stars this month | 14,051 | 1,460 |
