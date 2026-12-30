@@ -7,14 +7,15 @@
 - **Repository:** [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
 - **Primary Language:** `Dart`
 - **First Seen on Trending:** 2026-12-26
-- **Last Seen on Trending:** 2026-12-29
-- **Total Appearances:** 5 (Daily: 1, Weekly: 0, Monthly: 4)
-- **Latest Stars:** 83,641 | **Latest Forks:** 3,476
+- **Last Seen on Trending:** 2026-12-30
+- **Total Appearances:** 6 (Daily: 1, Weekly: 0, Monthly: 5)
+- **Latest Stars:** 84,859 | **Latest Forks:** 3,511
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-30 | month | #12 | 52,290 stars this month | 84,859 | 3,511 |
 | 2026-12-29 | month | #11 | 51,425 stars this month | 83,641 | 3,476 |
 | 2026-12-28 | month | #11 | 50,250 stars this month | 81,904 | 3,410 |
 | 2026-12-27 | month | #12 | 48,794 stars this month | 79,998 | 3,338 |

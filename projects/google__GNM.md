@@ -7,14 +7,15 @@
 - **Repository:** [google/GNM](https://github.com/google/GNM)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-12-20
-- **Last Seen on Trending:** 2026-12-29
-- **Total Appearances:** 7 (Daily: 4, Weekly: 3, Monthly: 0)
-- **Latest Stars:** 11,124 | **Latest Forks:** 1,025
+- **Last Seen on Trending:** 2026-12-30
+- **Total Appearances:** 8 (Daily: 4, Weekly: 4, Monthly: 0)
+- **Latest Stars:** 11,413 | **Latest Forks:** 1,054
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-30 | week | #7 | 3,589 stars this week | 11,413 | 1,054 |
 | 2026-12-29 | week | #2 | 5,340 stars this week | 11,124 | 1,025 |
 | 2026-12-28 | week | #1 | 6,797 stars this week | 10,625 | 981 |
 | 2026-12-27 | week | #1 | 7,764 stars this week | 10,188 | 941 |

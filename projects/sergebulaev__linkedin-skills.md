@@ -7,14 +7,15 @@
 - **Repository:** [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-09-23
-- **Last Seen on Trending:** 2026-12-29
-- **Total Appearances:** 5 (Daily: 3, Weekly: 1, Monthly: 1)
-- **Latest Stars:** 9,049 | **Latest Forks:** 1,201
+- **Last Seen on Trending:** 2026-12-30
+- **Total Appearances:** 6 (Daily: 3, Weekly: 2, Monthly: 1)
+- **Latest Stars:** 9,427 | **Latest Forks:** 1,216
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-30 | week | #13 | 2,594 stars this week | 9,427 | 1,216 |
 | 2026-12-29 | today | #11 | 910 stars today | 9,049 | 1,201 |
 | 2026-12-28 | today | #4 | 675 stars today | 8,118 | 1,159 |
 | 2026-12-27 | today | #11 | 71 stars today | 7,295 | 1,120 |

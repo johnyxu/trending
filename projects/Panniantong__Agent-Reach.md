@@ -7,14 +7,16 @@
 - **Repository:** [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-08-03
-- **Last Seen on Trending:** 2026-12-29
-- **Total Appearances:** 29 (Daily: 10, Weekly: 13, Monthly: 6)
-- **Latest Stars:** 128,924 | **Latest Forks:** 11,617
+- **Last Seen on Trending:** 2026-12-30
+- **Total Appearances:** 31 (Daily: 11, Weekly: 14, Monthly: 6)
+- **Latest Stars:** 130,402 | **Latest Forks:** 11,705
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-30 | week | #11 | 6,938 stars this week | 130,402 | 11,705 |
+| 2026-12-30 | today | #7 | 1,676 stars today | 130,402 | 11,705 |
 | 2026-12-29 | today | #9 | 2,232 stars today | 128,924 | 11,617 |
 | 2026-12-28 | today | #3 | 1,913 stars today | 126,862 | 11,486 |
 | 2026-10-31 | month | #20 | 21,207 stars this month | 106,833 | 9,497 |
