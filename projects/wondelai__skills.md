@@ -7,14 +7,15 @@
 - **Repository:** [wondelai/skills](https://github.com/wondelai/skills)
 - **Primary Language:** `Shell`
 - **First Seen on Trending:** 2026-12-25
-- **Last Seen on Trending:** 2026-12-30
-- **Total Appearances:** 6 (Daily: 0, Weekly: 0, Monthly: 6)
-- **Latest Stars:** 4,659 | **Latest Forks:** 431
+- **Last Seen on Trending:** 2026-12-31
+- **Total Appearances:** 7 (Daily: 0, Weekly: 0, Monthly: 7)
+- **Latest Stars:** 4,815 | **Latest Forks:** 441
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-31 | month | #18 | 1,922 stars this month | 4,815 | 441 |
 | 2026-12-30 | month | #16 | 1,782 stars this month | 4,659 | 431 |
 | 2026-12-29 | month | #14 | 1,585 stars this month | 4,513 | 424 |
 | 2026-12-28 | month | #14 | 1,411 stars this month | 4,308 | 416 |

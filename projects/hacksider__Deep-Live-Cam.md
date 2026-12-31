@@ -7,14 +7,15 @@
 - **Repository:** [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-12-23
-- **Last Seen on Trending:** 2026-12-30
-- **Total Appearances:** 6 (Daily: 2, Weekly: 4, Monthly: 0)
-- **Latest Stars:** 103,264 | **Latest Forks:** 14,968
+- **Last Seen on Trending:** 2026-12-31
+- **Total Appearances:** 7 (Daily: 2, Weekly: 5, Monthly: 0)
+- **Latest Stars:** 103,585 | **Latest Forks:** 14,992
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-31 | week | #9 | 2,399 stars this week | 103,585 | 14,992 |
 | 2026-12-30 | week | #5 | 2,906 stars this week | 103,264 | 14,968 |
 | 2026-12-29 | week | #9 | 2,978 stars this week | 103,012 | 14,941 |
 | 2026-12-28 | week | #11 | 2,940 stars this week | 102,668 | 14,911 |

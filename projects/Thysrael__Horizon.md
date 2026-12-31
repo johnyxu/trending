@@ -7,14 +7,16 @@
 - **Repository:** [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-11-05
-- **Last Seen on Trending:** 2026-12-30
-- **Total Appearances:** 12 (Daily: 7, Weekly: 4, Monthly: 1)
-- **Latest Stars:** 23,896 | **Latest Forks:** 3,081
+- **Last Seen on Trending:** 2026-12-31
+- **Total Appearances:** 14 (Daily: 7, Weekly: 5, Monthly: 2)
+- **Latest Stars:** 24,602 | **Latest Forks:** 3,169
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-31 | month | #10 | 9,290 stars this month | 24,602 | 3,169 |
+| 2026-12-31 | week | #1 | 8,288 stars this week | 24,602 | 3,169 |
 | 2026-12-30 | month | #14 | 8,209 stars this month | 23,896 | 3,081 |
 | 2026-12-30 | week | #1 | 7,285 stars this week | 23,896 | 3,081 |
 | 2026-12-30 | today | #3 | 1,197 stars today | 23,896 | 3,081 |

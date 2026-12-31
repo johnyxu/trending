@@ -7,14 +7,15 @@
 - **Repository:** [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
 - **Primary Language:** `JavaScript`
 - **First Seen on Trending:** 2026-09-07
-- **Last Seen on Trending:** 2026-10-05
-- **Total Appearances:** 12 (Daily: 5, Weekly: 7, Monthly: 0)
-- **Latest Stars:** 53,074 | **Latest Forks:** 7,917
+- **Last Seen on Trending:** 2026-12-31
+- **Total Appearances:** 13 (Daily: 6, Weekly: 7, Monthly: 0)
+- **Latest Stars:** 69,991 | **Latest Forks:** 10,486
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-31 | today | #9 | 313 stars today | 69,991 | 10,486 |
 | 2026-10-05 | today | #3 | 197 stars today | 53,074 | 7,917 |
 | 2026-10-03 | today | #8 | 140 stars today | 52,420 | 7,879 |
 | 2026-09-15 | week | #18 | 2,344 stars this week | 50,245 | 7,610 |
