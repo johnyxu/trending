@@ -7,14 +7,17 @@
 - **Repository:** [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-12-26
-- **Last Seen on Trending:** 2026-12-31
-- **Total Appearances:** 11 (Daily: 6, Weekly: 3, Monthly: 2)
-- **Latest Stars:** 14,888 | **Latest Forks:** 1,195
+- **Last Seen on Trending:** 2027-01-01
+- **Total Appearances:** 14 (Daily: 7, Weekly: 4, Monthly: 3)
+- **Latest Stars:** 16,005 | **Latest Forks:** 1,298
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-01 | month | #4 | 9,413 stars this month | 16,005 | 1,298 |
+| 2027-01-01 | week | #2 | 8,531 stars this week | 16,005 | 1,298 |
+| 2027-01-01 | today | #1 | 1,260 stars today | 16,005 | 1,298 |
 | 2026-12-31 | month | #11 | 8,223 stars this month | 14,888 | 1,195 |
 | 2026-12-31 | week | #2 | 7,338 stars this week | 14,888 | 1,195 |
 | 2026-12-31 | today | #2 | 2,326 stars today | 14,888 | 1,195 |

@@ -7,14 +7,15 @@
 - **Repository:** [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
 - **Primary Language:** `Go`
 - **First Seen on Trending:** 2026-12-11
-- **Last Seen on Trending:** 2026-12-31
-- **Total Appearances:** 22 (Daily: 2, Weekly: 0, Monthly: 20)
-- **Latest Stars:** 59,895 | **Latest Forks:** 21,547
+- **Last Seen on Trending:** 2027-01-01
+- **Total Appearances:** 23 (Daily: 2, Weekly: 0, Monthly: 21)
+- **Latest Stars:** 61,078 | **Latest Forks:** 22,034
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-01 | month | #7 | 34,539 stars this month | 61,078 | 22,034 |
 | 2026-12-31 | month | #5 | 34,314 stars this month | 59,895 | 21,547 |
 | 2026-12-30 | month | #4 | 32,580 stars this month | 58,365 | 20,942 |
 | 2026-12-29 | month | #3 | 32,080 stars this month | 56,659 | 20,273 |

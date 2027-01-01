@@ -7,12 +7,13 @@
 - **Repository:** [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-12-31
-- **Last Seen on Trending:** 2026-12-31
-- **Total Appearances:** 1 (Daily: 0, Weekly: 1, Monthly: 0)
-- **Latest Stars:** 13,410 | **Latest Forks:** 3,394
+- **Last Seen on Trending:** 2027-01-01
+- **Total Appearances:** 2 (Daily: 0, Weekly: 2, Monthly: 0)
+- **Latest Stars:** 13,744 | **Latest Forks:** 3,448
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-01 | week | #8 | 2,643 stars this week | 13,744 | 3,448 |
 | 2026-12-31 | week | #10 | 2,377 stars this week | 13,410 | 3,394 |

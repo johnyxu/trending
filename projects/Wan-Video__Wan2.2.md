@@ -7,14 +7,15 @@
 - **Repository:** [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-12-28
-- **Last Seen on Trending:** 2026-12-31
-- **Total Appearances:** 4 (Daily: 0, Weekly: 0, Monthly: 4)
-- **Latest Stars:** 21,664 | **Latest Forks:** 3,105
+- **Last Seen on Trending:** 2027-01-01
+- **Total Appearances:** 5 (Daily: 0, Weekly: 0, Monthly: 5)
+- **Latest Stars:** 21,816 | **Latest Forks:** 3,119
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-01 | month | #22 | 2,760 stars this month | 21,816 | 3,119 |
 | 2026-12-31 | month | #22 | 2,611 stars this month | 21,664 | 3,105 |
 | 2026-12-30 | month | #19 | 2,449 stars this month | 21,478 | 3,089 |
 | 2026-12-29 | month | #21 | 2,261 stars this month | 21,319 | 3,066 |

@@ -1,20 +1,21 @@
 # [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
-> 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+> 4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
 ## 📊 Project Metadata
 
 - **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-12-20
-- **Last Seen on Trending:** 2026-12-31
-- **Total Appearances:** 14 (Daily: 4, Weekly: 7, Monthly: 3)
-- **Latest Stars:** 56,050 | **Latest Forks:** 8,045
+- **Last Seen on Trending:** 2027-01-01
+- **Total Appearances:** 15 (Daily: 4, Weekly: 7, Monthly: 4)
+- **Latest Stars:** 56,172 | **Latest Forks:** 8,062
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-01 | month | #23 | 5,710 stars this month | 56,172 | 8,062 |
 | 2026-12-31 | month | #23 | 5,614 stars this month | 56,050 | 8,045 |
 | 2026-12-29 | month | #19 | 5,319 stars this month | 55,794 | 7,980 |
 | 2026-12-29 | week | #14 | 2,473 stars this week | 55,794 | 7,980 |

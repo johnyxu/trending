@@ -7,14 +7,15 @@
 - **Repository:** [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 - **Primary Language:** `HTML`
 - **First Seen on Trending:** 2026-12-17
-- **Last Seen on Trending:** 2026-12-31
-- **Total Appearances:** 18 (Daily: 3, Weekly: 10, Monthly: 5)
-- **Latest Stars:** 77,139 | **Latest Forks:** 7,406
+- **Last Seen on Trending:** 2027-01-01
+- **Total Appearances:** 19 (Daily: 3, Weekly: 10, Monthly: 6)
+- **Latest Stars:** 77,402 | **Latest Forks:** 7,428
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-01 | month | #20 | 8,042 stars this month | 77,402 | 7,428 |
 | 2026-12-31 | month | #20 | 7,784 stars this month | 77,139 | 7,406 |
 | 2026-12-30 | month | #17 | 7,580 stars this month | 76,941 | 7,401 |
 | 2026-12-29 | month | #17 | 7,323 stars this month | 76,736 | 7,387 |

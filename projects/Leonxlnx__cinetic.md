@@ -7,14 +7,16 @@
 - **Repository:** [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 - **Primary Language:** `TypeScript`
 - **First Seen on Trending:** 2026-12-19
-- **Last Seen on Trending:** 2026-12-31
-- **Total Appearances:** 18 (Daily: 5, Weekly: 12, Monthly: 1)
-- **Latest Stars:** 16,420 | **Latest Forks:** 1,055
+- **Last Seen on Trending:** 2027-01-01
+- **Total Appearances:** 20 (Daily: 5, Weekly: 13, Monthly: 2)
+- **Latest Stars:** 16,983 | **Latest Forks:** 1,099
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-01 | month | #3 | 15,206 stars this month | 16,983 | 1,099 |
+| 2027-01-01 | week | #14 | 4,689 stars this week | 16,983 | 1,099 |
 | 2026-12-31 | month | #2 | 14,739 stars this month | 16,420 | 1,055 |
 | 2026-12-31 | week | #13 | 5,078 stars this week | 16,420 | 1,055 |
 | 2026-12-30 | week | #6 | 5,743 stars this week | 15,830 | 1,016 |

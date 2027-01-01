@@ -7,14 +7,15 @@
 - **Repository:** [google-gemini/demolab](https://github.com/google-gemini/demolab)
 - **Primary Language:** `JavaScript`
 - **First Seen on Trending:** 2026-12-25
-- **Last Seen on Trending:** 2026-12-31
-- **Total Appearances:** 6 (Daily: 4, Weekly: 0, Monthly: 2)
-- **Latest Stars:** 12,116 | **Latest Forks:** 752
+- **Last Seen on Trending:** 2027-01-01
+- **Total Appearances:** 7 (Daily: 4, Weekly: 0, Monthly: 3)
+- **Latest Stars:** 12,293 | **Latest Forks:** 760
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-01 | month | #6 | 8,854 stars this month | 12,293 | 760 |
 | 2026-12-31 | month | #3 | 9,640 stars this month | 12,116 | 752 |
 | 2026-12-30 | month | #2 | 9,343 stars this month | 11,913 | 742 |
 | 2026-12-28 | today | #7 | 504 stars today | 11,341 | 700 |

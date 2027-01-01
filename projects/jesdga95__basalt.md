@@ -7,14 +7,15 @@
 - **Repository:** [jesdga95/basalt](https://github.com/jesdga95/basalt)
 - **Primary Language:** `C++`
 - **First Seen on Trending:** 2026-12-07
-- **Last Seen on Trending:** 2026-12-31
-- **Total Appearances:** 21 (Daily: 3, Weekly: 12, Monthly: 6)
-- **Latest Stars:** 11,256 | **Latest Forks:** 1,978
+- **Last Seen on Trending:** 2027-01-01
+- **Total Appearances:** 22 (Daily: 3, Weekly: 12, Monthly: 7)
+- **Latest Stars:** 11,458 | **Latest Forks:** 2,015
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-01 | month | #2 | 8,937 stars this month | 11,458 | 2,015 |
 | 2026-12-31 | month | #4 | 8,831 stars this month | 11,256 | 1,978 |
 | 2026-12-30 | month | #3 | 8,607 stars this month | 11,037 | 1,924 |
 | 2026-12-29 | month | #2 | 8,430 stars this month | 10,814 | 1,878 |
