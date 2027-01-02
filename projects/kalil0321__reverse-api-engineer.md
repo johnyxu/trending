@@ -7,14 +7,16 @@
 - **Repository:** [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-12-23
-- **Last Seen on Trending:** 2027-01-01
-- **Total Appearances:** 16 (Daily: 5, Weekly: 9, Monthly: 2)
-- **Latest Stars:** 17,394 | **Latest Forks:** 1,607
+- **Last Seen on Trending:** 2027-01-02
+- **Total Appearances:** 18 (Daily: 5, Weekly: 10, Monthly: 3)
+- **Latest Stars:** 18,444 | **Latest Forks:** 1,695
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-02 | month | #12 | 13,093 stars this month | 18,444 | 1,695 |
+| 2027-01-02 | week | #4 | 7,012 stars this week | 18,444 | 1,695 |
 | 2027-01-01 | month | #11 | 12,054 stars this month | 17,394 | 1,607 |
 | 2027-01-01 | week | #3 | 7,424 stars this week | 17,394 | 1,607 |
 | 2026-12-31 | month | #12 | 11,142 stars this month | 16,144 | 1,493 |

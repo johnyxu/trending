@@ -7,14 +7,15 @@
 - **Repository:** [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-12-20
-- **Last Seen on Trending:** 2027-01-01
-- **Total Appearances:** 15 (Daily: 4, Weekly: 7, Monthly: 4)
-- **Latest Stars:** 56,172 | **Latest Forks:** 8,062
+- **Last Seen on Trending:** 2027-01-02
+- **Total Appearances:** 16 (Daily: 4, Weekly: 7, Monthly: 5)
+- **Latest Stars:** 56,258 | **Latest Forks:** 8,079
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-02 | month | #25 | 5,753 stars this month | 56,258 | 8,079 |
 | 2027-01-01 | month | #23 | 5,710 stars this month | 56,172 | 8,062 |
 | 2026-12-31 | month | #23 | 5,614 stars this month | 56,050 | 8,045 |
 | 2026-12-29 | month | #19 | 5,319 stars this month | 55,794 | 7,980 |

@@ -7,14 +7,15 @@
 - **Repository:** [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
 - **Primary Language:** `Rust`
 - **First Seen on Trending:** 2026-12-19
-- **Last Seen on Trending:** 2026-12-30
-- **Total Appearances:** 15 (Daily: 6, Weekly: 9, Monthly: 0)
-- **Latest Stars:** 15,362 | **Latest Forks:** 1,116
+- **Last Seen on Trending:** 2027-01-02
+- **Total Appearances:** 16 (Daily: 6, Weekly: 9, Monthly: 1)
+- **Latest Stars:** 15,581 | **Latest Forks:** 1,134
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-02 | month | #14 | 5,578 stars this month | 15,581 | 1,134 |
 | 2026-12-30 | week | #10 | 2,379 stars this week | 15,362 | 1,116 |
 | 2026-12-29 | week | #7 | 2,923 stars this week | 15,194 | 1,106 |
 | 2026-12-28 | week | #7 | 3,474 stars this week | 14,940 | 1,091 |

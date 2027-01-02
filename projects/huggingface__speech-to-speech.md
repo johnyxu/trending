@@ -1,20 +1,21 @@
 # [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)
 
-> Build local voice agents with open-source models
+> Build voice agents with open-source models
 
 ## 📊 Project Metadata
 
 - **Repository:** [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-07-30
-- **Last Seen on Trending:** 2026-08-12
-- **Total Appearances:** 16 (Daily: 2, Weekly: 0, Monthly: 14)
-- **Latest Stars:** 12,239 | **Latest Forks:** 1,495
+- **Last Seen on Trending:** 2027-01-02
+- **Total Appearances:** 17 (Daily: 3, Weekly: 0, Monthly: 14)
+- **Latest Stars:** 14,788 | **Latest Forks:** 1,813
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-02 | today | #12 | 195 stars today | 14,788 | 1,813 |
 | 2026-08-12 | month | #17 | 6,179 stars this month | 12,239 | 1,495 |
 | 2026-08-11 | month | #19 | 6,184 stars this month | 12,015 | 1,474 |
 | 2026-08-10 | month | #19 | 6,143 stars this month | 11,877 | 1,464 |

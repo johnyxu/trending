@@ -7,14 +7,15 @@
 - **Repository:** [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
 - **Primary Language:** `Not Specified`
 - **First Seen on Trending:** 2026-09-02
-- **Last Seen on Trending:** 2027-01-01
-- **Total Appearances:** 29 (Daily: 2, Weekly: 10, Monthly: 17)
-- **Latest Stars:** 149,925 | **Latest Forks:** 15,838
+- **Last Seen on Trending:** 2027-01-02
+- **Total Appearances:** 30 (Daily: 2, Weekly: 10, Monthly: 18)
+- **Latest Stars:** 150,397 | **Latest Forks:** 15,876
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-02 | month | #17 | 20,557 stars this month | 150,397 | 15,876 |
 | 2027-01-01 | month | #13 | 20,367 stars this month | 149,925 | 15,838 |
 | 2026-12-31 | month | #9 | 20,045 stars this month | 149,415 | 15,805 |
 | 2026-12-30 | month | #8 | 19,330 stars this month | 148,842 | 15,767 |

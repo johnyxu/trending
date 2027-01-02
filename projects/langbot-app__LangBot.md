@@ -7,14 +7,15 @@
 - **Repository:** [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-12-10
-- **Last Seen on Trending:** 2027-01-01
-- **Total Appearances:** 22 (Daily: 4, Weekly: 10, Monthly: 8)
-- **Latest Stars:** 28,304 | **Latest Forks:** 2,654
+- **Last Seen on Trending:** 2027-01-02
+- **Total Appearances:** 23 (Daily: 4, Weekly: 10, Monthly: 9)
+- **Latest Stars:** 28,457 | **Latest Forks:** 2,665
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-02 | month | #5 | 9,245 stars this month | 28,457 | 2,665 |
 | 2027-01-01 | month | #5 | 9,119 stars this month | 28,304 | 2,654 |
 | 2026-12-31 | month | #6 | 8,916 stars this month | 28,127 | 2,647 |
 | 2026-12-30 | month | #6 | 8,715 stars this month | 27,921 | 2,629 |

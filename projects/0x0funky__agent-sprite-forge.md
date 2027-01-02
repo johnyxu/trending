@@ -1,20 +1,22 @@
 # [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 
-> Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+> Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.
 
 ## 📊 Project Metadata
 
 - **Repository:** [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-12-26
-- **Last Seen on Trending:** 2027-01-01
-- **Total Appearances:** 14 (Daily: 7, Weekly: 4, Monthly: 3)
-- **Latest Stars:** 16,005 | **Latest Forks:** 1,298
+- **Last Seen on Trending:** 2027-01-02
+- **Total Appearances:** 16 (Daily: 7, Weekly: 5, Monthly: 4)
+- **Latest Stars:** 16,746 | **Latest Forks:** 1,352
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-02 | month | #4 | 10,223 stars this month | 16,746 | 1,352 |
+| 2027-01-02 | week | #1 | 9,273 stars this week | 16,746 | 1,352 |
 | 2027-01-01 | month | #4 | 9,413 stars this month | 16,005 | 1,298 |
 | 2027-01-01 | week | #2 | 8,531 stars this week | 16,005 | 1,298 |
 | 2027-01-01 | today | #1 | 1,260 stars today | 16,005 | 1,298 |

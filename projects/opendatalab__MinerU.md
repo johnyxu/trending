@@ -7,14 +7,15 @@
 - **Repository:** [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
 - **Primary Language:** `Python`
 - **First Seen on Trending:** 2026-12-27
-- **Last Seen on Trending:** 2027-01-01
-- **Total Appearances:** 8 (Daily: 5, Weekly: 3, Monthly: 0)
-- **Latest Stars:** 90,631 | **Latest Forks:** 7,273
+- **Last Seen on Trending:** 2027-01-02
+- **Total Appearances:** 9 (Daily: 5, Weekly: 4, Monthly: 0)
+- **Latest Stars:** 91,030 | **Latest Forks:** 7,311
 
 ## 📈 Trending History
 
 | Date | Range | Rank | Period Stars | Total Stars | Forks |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-02 | week | #3 | 5,320 stars this week | 91,030 | 7,311 |
 | 2027-01-01 | week | #4 | 4,706 stars this week | 90,631 | 7,273 |
 | 2027-01-01 | today | #4 | 968 stars today | 90,631 | 7,273 |
 | 2026-12-31 | week | #7 | 3,770 stars this week | 89,817 | 7,232 |
